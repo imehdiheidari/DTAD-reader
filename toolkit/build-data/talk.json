@@ -10,7 +10,12 @@
 "We are Simay, Isabela and Mehdi, and today we present Chapter 2 of Tim Ingold's book <i>Making</i>, called \"The materials of life\"."
 ],
 [
-"Tim Ingold is a British anthropologist.",
+"Tim Ingold is a British anthropologist, not an architect.",
+"He teaches at the University of Aberdeen in Scotland, and he did his fieldwork with Sámi reindeer herders in Finnish Lapland.",
+"He was influenced by phenomenology, by thinkers like Merleau-Ponty and Heidegger, and by the psychologist James Gibson.",
+"That is why he looks at making from the side of the hand and the material, not from the side of the plan and the designer."
+],
+[
 "This book grew out of a course he taught at the University of Aberdeen, called \"The 4 As\": Anthropology, Archaeology, Art and Architecture.",
 "In this course, students did not only read.",
 "They made things with their own hands, because for Ingold we learn about the world by making, not only by looking."
@@ -30,12 +35,12 @@
 "And second, what does this mean for digital fabrication today, when the form is already designed on a screen?"
 ],
 [
-"Our talk has three parts: Ingold's key ideas, then examples from different cultures and from our own work, and finally what this means for design today.",
+"Our talk has three parts: Ingold's key ideas, then examples from different cultures and from our own work, then what this means for design today, and finally a short critical view.",
 "Let's begin."
 ]
 ],
-"fa": "صبح بخیر. ما سیمای، ایزابلا و مهدی هستیم و امروز فصل دوم کتاب «ساختن» از تیم اینگولد را ارائه می‌کنیم، با عنوان «مواد زندگی».<br><br>تیم اینگولد انسان‌شناس بریتانیایی است. این کتاب از درسی بیرون آمده که در دانشگاه آبردین درس می‌داد، به اسم «چهار A»: انسان‌شناسی، باستان‌شناسی، هنر و معماری. در این درس دانشجوها فقط نمی‌خواندند؛ با دست خودشان چیز می‌ساختند. چون برای اینگولد ما جهان را با ساختن یاد می‌گیریم، نه فقط با نگاه‌کردن.<br><br>فصل ما در واقع از همان کلاس شروع می‌شود. هفته‌ی اول دانشجوها شیء آوردند، و هفته‌ی دوم ماده، مثل شن و گل، و حس کردند این دو چقدر با هم فرق دارند. ایزابلا بیشتر درباره‌اش می‌گوید.<br><br>فصل یک سؤال ساده می‌پرسد: وقتی چیزی می‌سازیم، واقعاً چه کسی نتیجه را شکل می‌دهد؟ سازنده با ایده‌ای که در ذهن دارد، یا خودِ ماده؟<br><br>مثال اصلی اینگولد را دنبال می‌کنیم، یعنی دانشجوهایی که در ساحلی سرد در اسکاتلند سبد بید می‌بافند، و روی دو سؤال تمرکز می‌کنیم. اول، مقاومت بید چطور بافتن و شکل سبد را تغییر می‌دهد؟ دوم، این برای ساخت دیجیتال امروز چه معنایی دارد، وقتی فرم از قبل روی صفحه طراحی شده است؟<br><br>ارائه‌ی ما سه بخش دارد: ایده‌های اصلی اینگولد، بعد مثال‌هایی از فرهنگ‌های مختلف و از کار خودمان، و در آخر معنای این‌ها برای طراحی امروز. شروع کنیم.",
-"tip": "این اسلاید خودت است (حدود ۱:۴۵). دو سؤال استاد را آرام و با مکث بگو. تلفظ: آبِردین (Aberdeen)، فور ایز (The 4 As)، آرکی‌آلِجی (Archaeology)."
+"fa": "صبح بخیر. ما سیمای، ایزابلا و مهدی هستیم و امروز فصل دوم کتاب «ساختن» از تیم اینگولد را ارائه می‌کنیم، با عنوان «مواد زندگی».<br><br>تیم اینگولد انسان‌شناس بریتانیایی است، نه معمار. در دانشگاه آبردین در اسکاتلند درس می‌دهد و کار میدانی‌اش را با گله‌داران گوزن شمالی، قوم سامی، در لاپلند فنلاند انجام داده است. از پدیدارشناسی، یعنی متفکرانی مثل مرلوپونتی و هایدگر، و از روان‌شناس، جیمز گیبسون، تأثیر گرفته است. برای همین ساختن را از طرفِ دست و ماده می‌بیند، نه از طرفِ نقشه و طراح.<br><br>این کتاب از درسی بیرون آمده که در دانشگاه آبردین درس می‌داد، به اسم «چهار A»: انسان‌شناسی، باستان‌شناسی، هنر و معماری. در این درس دانشجوها فقط نمی‌خواندند؛ با دست خودشان چیز می‌ساختند. چون برای اینگولد ما جهان را با ساختن یاد می‌گیریم، نه فقط با نگاه‌کردن.<br><br>فصل ما در واقع از همان کلاس شروع می‌شود. هفته‌ی اول دانشجوها شیء آوردند، و هفته‌ی دوم ماده، مثل شن و گل، و حس کردند این دو چقدر با هم فرق دارند. ایزابلا بیشتر درباره‌اش می‌گوید.<br><br>فصل یک سؤال ساده می‌پرسد: وقتی چیزی می‌سازیم، واقعاً چه کسی نتیجه را شکل می‌دهد؟ سازنده با ایده‌ای که در ذهن دارد، یا خودِ ماده؟<br><br>مثال اصلی اینگولد را دنبال می‌کنیم، یعنی دانشجوهایی که در ساحلی سرد در اسکاتلند سبد بید می‌بافند، و روی دو سؤال تمرکز می‌کنیم. اول، مقاومت بید چطور بافتن و شکل سبد را تغییر می‌دهد؟ دوم، این برای ساخت دیجیتال امروز چه معنایی دارد، وقتی فرم از قبل روی صفحه طراحی شده است؟<br><br>ارائه‌ی ما سه بخش دارد: ایده‌های اصلی اینگولد، بعد مثال‌هایی از فرهنگ‌های مختلف و از کار خودمان، بعد معنای این‌ها برای طراحی امروز، و در آخر یک نگاه انتقادی کوتاه. شروع کنیم.",
+"tip": "این اسلاید خودت است (حدود ۲:۱۵). دو سؤال استاد را آرام و با مکث بگو. تلفظ: آبِردین (Aberdeen)، فور ایز (The 4 As)، آرکی‌آلِجی (Archaeology). مِرلو-پونتی، هایدِگِر، گیبسِن، لَپلَند، سامی."
 },
 {
 "n": "2",
@@ -329,6 +334,42 @@
 },
 {
 "n": "17",
+"t": "A critical view  (new slide)",
+"paras": [
+[
+"Before we finish, we want to look at Ingold with a critical eye."
+],
+[
+"First, he may <b>romanticise handcraft</b>.",
+"His examples are baskets, string and clay.",
+"He says very little about industry, mass production, labour or money."
+],
+[
+"Second, he <b>plays down design intent</b>.",
+"In real architecture we need drawings, contracts and budgets.",
+"We cannot only follow the material."
+],
+[
+"Third, <b>scale</b>.",
+"A basket is small, and one person can correspond with it.",
+"A building needs many people, machines and years."
+],
+[
+"Fourth, his view comes from a <b>local, northern context</b>, from Scottish beaches and Finnish Lapland, but it is presented as true for all making."
+],
+[
+"Our own pavilion shows a middle way.",
+"The material spoke, and it changed our form.",
+"But we also needed Grasshopper, calculation and a plan.",
+"So it was not design or material.",
+"It was a <b>dialogue</b> between them."
+]
+],
+"fa": "قبل از اینکه تمام کنیم، می‌خواهیم با نگاهی انتقادی به اینگولد نگاه کنیم.<br><br>اول، ممکن است کارِ دستی را «رمانتیک» کند. مثال‌هایش سبد، نخ و گِل است. درباره‌ی صنعت، تولید انبوه، نیروی کار و پول خیلی کم حرف می‌زند.<br><br>دوم، نیت و طرحِ طراح را کم‌اهمیت نشان می‌دهد. در معماری واقعی به نقشه، قرارداد و بودجه احتیاج داریم. نمی‌توانیم فقط دنبالِ ماده برویم.<br><br>سوم، مقیاس. سبد کوچک است و یک نفر می‌تواند با آن «همراهی» کند. یک ساختمان به آدم‌ها، ماشین‌ها و سال‌های زیادی احتیاج دارد.<br><br>چهارم، نگاهش از یک زمینه‌ی محلی و شمالی می‌آید، از ساحل‌های اسکاتلند و لاپلند فنلاند، ولی طوری مطرح می‌شود که انگار برای همه‌ی انواع ساختن درست است.<br><br>پاویون خودمان یک راهِ میانه را نشان می‌دهد. ماده حرف زد و فرم ما را عوض کرد. ولی به گرس‌هاپر، محاسبه و نقشه هم احتیاج داشتیم. پس مسئله «طرح یا ماده» نبود؛ «گفت‌وگو» بین آن دو بود.",
+"tip": "اسلاید تازه (حدود ۱ دقیقه). چهار نقد را با شماره بگو: First, Second, Third, Fourth. جمله‌ی آخر (dialogue) را آرام بگو؛ پلی است به جمله‌ی پایانی اینگولد. تلفظ: رومَنتیسایز، اینتِنت."
+},
+{
+"n": "18",
 "t": "Closing quote (+ spoken line about pyramids)",
 "paras": [
 [
@@ -345,7 +386,7 @@
 "tip": "نگو که «از هم یاد نگرفتند»؛ چغازنبیل زیگورات ایلامی است و از بین‌النهرین اثر گرفته."
 },
 {
-"n": "18",
+"n": "19",
 "t": "References + discussion",
 "paras": [
 [
