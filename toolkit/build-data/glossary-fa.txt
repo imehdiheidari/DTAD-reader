@@ -4002,3 +4002,35 @@ upside|بالا (upside down: وارونه)
 usual|معمول
 wind|باد
 wooden|چوبی
+begin|شروع کردن
+begins|شروع می‌شود
+brought|آورد، آوردند (گذشته‌ی bring)
+isabela|ایزابلا (اسم)
+mehdi|مهدی (اسم)
+simay|سیمای (اسم)
+taught|درس داد (گذشته‌ی teach)
+beaches|ساحل‌ها
+budgets|بودجه‌ها
+contracts|قراردادها
+finish|تمام کردن
+finnish|فنلاندی
+gibson|گیبسون (جیمز گیبسون، روان‌شناس)
+handcraft|کار دستی، صنایع دستی
+heidegger|هایدگر (فیلسوف آلمانی)
+herders|گله‌داران
+intent|نیت، قصد
+james|جیمز (اسم)
+labour|نیروی کار، کار
+lapland|لاپلند (شمال فنلاند)
+local|محلی
+merleau-ponty|مرلوپونتی (فیلسوف فرانسوی)
+northern|شمالی
+phenomenology|پدیدارشناسی
+psychologist|روان‌شناس
+reindeer|گوزن شمالی
+romanticise|رمانتیک کردن، آرمانی نشان دادن
+scottish|اسکاتلندی
+spoke|حرف زد (گذشته‌ی speak)
+string|نخ، ریسمان
+sámi|سامی (مردم بومی شمال اروپا)
+teaches|درس می‌دهد

@@ -1,23 +1,69 @@
 {
-"title": "Ingold presentation · Making, Ch. 2 · Thu 26.11.2026",
+"title": "Ingold presentation · Making, Ch. 2",
 "slides": [
 {
 "n": "1",
-"t": "MAKING – Title",
+"t": "MAKING – Introduction",
 "paras": [
 [
 "Good morning everyone.",
-"Today we present Chapter 2 of Tim Ingold's book <i>Making</i>, called \"The materials of life\".",
-"Our focus is one simple question: when we make something, who really shapes the result?",
-"Is it the maker, with an idea in the head, or is it the material itself?",
-"We will follow Ingold's main example, students weaving willow baskets on a beach in Scotland, and then we will ask what this means for digital fabrication today."
+"We are Simay, Isabela and Mehdi, and today we present Chapter 2 of Tim Ingold's book <i>Making</i>, called \"The materials of life\"."
+],
+[
+"Tim Ingold is a British anthropologist, not an architect.",
+"He teaches at the University of Aberdeen in Scotland, and he did his fieldwork with Sámi reindeer herders in Finnish Lapland.",
+"He was influenced by phenomenology, by thinkers like Merleau-Ponty and Heidegger, and by the psychologist James Gibson.",
+"That is why he looks at making from the side of the hand and the material, not from the side of the plan and the designer."
+],
+[
+"This book grew out of a course he taught at the University of Aberdeen, called \"The 4 As\": Anthropology, Archaeology, Art and Architecture.",
+"In this course, students did not only read.",
+"They made things with their own hands, because for Ingold we learn about the world by making, not only by looking."
+],
+[
+"Our chapter actually begins in that class.",
+"In the first week, the students brought objects, and in the second week, materials like sand and mud, and they felt how different the two are.",
+"Isabela will tell you more about this."
+],
+[
+"The chapter asks one simple question: when we make something, who really shapes the result?",
+"The maker, with an idea in the head, or the material itself?"
+],
+[
+"We will follow Ingold's main example, students weaving willow baskets on a cold beach in Scotland, and focus on two questions.",
+"First, how does the resistance of the willow change the weaving and the shape of the basket?",
+"And second, what does this mean for digital fabrication today, when the form is already designed on a screen?"
 ]
 ],
-"fa": "صبح بخیر. امروز فصل دوم کتاب «ساختن» (Making) از تیم اینگولد را ارائه می‌کنیم، با عنوان «مواد زندگی». تمرکز ما یک سؤال ساده است: وقتی چیزی می‌سازیم، واقعاً چه کسی نتیجه را شکل می‌دهد؟ سازنده با ایده‌ای که در ذهن دارد، یا خودِ ماده؟ مثال اصلی اینگولد را دنبال می‌کنیم، یعنی دانشجوهایی که در ساحلی در اسکاتلند سبد بید می‌بافند، و بعد می‌پرسیم این حرف برای ساخت دیجیتال امروز چه معنایی دارد.",
-"tip": "آرام شروع کن و سؤال اصلی را با مکث بگو."
+"fa": "صبح بخیر. ما سیمای، ایزابلا و مهدی هستیم و امروز فصل دوم کتاب «ساختن» از تیم اینگولد را ارائه می‌کنیم، با عنوان «مواد زندگی».<br><br>تیم اینگولد انسان‌شناس بریتانیایی است، نه معمار. در دانشگاه آبردین در اسکاتلند درس می‌دهد و کار میدانی‌اش را با گله‌داران گوزن شمالی، قوم سامی، در لاپلند فنلاند انجام داده است. از پدیدارشناسی، یعنی متفکرانی مثل مرلوپونتی و هایدگر، و از روان‌شناس، جیمز گیبسون، تأثیر گرفته است. برای همین ساختن را از طرفِ دست و ماده می‌بیند، نه از طرفِ نقشه و طراح.<br><br>این کتاب از درسی بیرون آمده که در دانشگاه آبردین درس می‌داد، به اسم «چهار A»: انسان‌شناسی، باستان‌شناسی، هنر و معماری. در این درس دانشجوها فقط نمی‌خواندند؛ با دست خودشان چیز می‌ساختند. چون برای اینگولد ما جهان را با ساختن یاد می‌گیریم، نه فقط با نگاه‌کردن.<br><br>فصل ما در واقع از همان کلاس شروع می‌شود. هفته‌ی اول دانشجوها شیء آوردند، و هفته‌ی دوم ماده، مثل شن و گل، و حس کردند این دو چقدر با هم فرق دارند. ایزابلا بیشتر درباره‌اش می‌گوید.<br><br>فصل یک سؤال ساده می‌پرسد: وقتی چیزی می‌سازیم، واقعاً چه کسی نتیجه را شکل می‌دهد؟ سازنده با ایده‌ای که در ذهن دارد، یا خودِ ماده؟<br><br>مثال اصلی اینگولد را دنبال می‌کنیم، یعنی دانشجوهایی که در ساحلی سرد در اسکاتلند سبد بید می‌بافند، و روی دو سؤال تمرکز می‌کنیم. اول، مقاومت بید چطور بافتن و شکل سبد را تغییر می‌دهد؟ دوم، این برای ساخت دیجیتال امروز چه معنایی دارد، وقتی فرم از قبل روی صفحه طراحی شده است؟",
+"tip": "این اسلاید خودت است (حدود ۲ دقیقه). دو سؤال استاد را آرام و با مکث بگو. تلفظ: آبِردین (Aberdeen)، فور ایز (The 4 As)، آرکی‌آلِجی (Archaeology). مِرلو-پونتی، هایدِگِر، گیبسِن، لَپلَند، سامی."
 },
 {
 "n": "2",
+"t": "Contents  (new slide in Canva)",
+"paras": [
+[
+"Here is the plan for our talk."
+],
+[
+"First, Isabela will introduce Ingold's key ideas: knowing by doing, who shapes the result, hylomorphism, objects and materials, and resistance."
+],
+[
+"Then Simay will take us to the beach in Scotland, to the willow baskets, and explain correspondence, materiality and the return to alchemy."
+],
+[
+"After that, we look at cultural examples from Colombia, Turkey and Iran, and at our own bending-active pavilion."
+],
+[
+"Finally, I will connect all this to digital fabrication and to drawing, and we will end with a short critical view.",
+"Let's begin."
+]
+],
+"fa": "این نقشه‌ی ارائه‌ی ماست.<br><br>اول، ایزابلا ایده‌های اصلی اینگولد را معرفی می‌کند: دانستن از راه انجام‌دادن، اینکه چه کسی نتیجه را شکل می‌دهد، هیلومورفیسم، شیء و ماده، و مقاومت.<br><br>بعد، سیمای ما را به ساحل اسکاتلند و سبدهای بید می‌برد و همراهی (correspondence)، مادیت و بازگشت به کیمیاگری را توضیح می‌دهد.<br><br>بعد از آن، مثال‌های فرهنگی از کلمبیا، ترکیه و ایران را می‌بینیم، و پاویون bending-active خودمان را.<br><br>در آخر، من همه‌ی این‌ها را به ساخت دیجیتال و طراحی با دست (drawing) وصل می‌کنم و با یک نگاه انتقادی کوتاه تمام می‌کنیم. شروع کنیم.",
+"tip": "اسلاید تازه‌ی گروه (Contents)، ادامه‌ی مقدمه‌ی خودت (حدود ۴۰ ثانیه). موقع گفتن هر بخش به همان قسمت فهرست روی اسلاید اشاره کن. اگر اسلاید نقد به Canva اضافه شد، یک خط «A CRITICAL VIEW» هم به فهرست اضافه کنید."
+},
+{
+"n": "3",
 "t": "Know for yourself!",
 "paras": [
 [
@@ -31,7 +77,7 @@
 "tip": "کوتاه است؛ ۲۰ ثانیه کافی است."
 },
 {
-"n": "3",
+"n": "4",
 "t": "Who shapes the result?",
 "paras": [
 [
@@ -47,7 +93,7 @@
 "tip": "روی کلمه‌ی emerges تأکید کن."
 },
 {
-"n": "4",
+"n": "5",
 "t": "Hylomorphism",
 "paras": [
 [
@@ -63,7 +109,7 @@
 "tip": "تلفظ: هایلو-مورفیزم."
 },
 {
-"n": "5",
+"n": "6",
 "t": "Objects and materials",
 "paras": [
 [
@@ -79,7 +125,7 @@
 "tip": ""
 },
 {
-"n": "6",
+"n": "7",
 "t": "Resistance",
 "paras": [
 [
@@ -98,7 +144,7 @@
 "tip": ""
 },
 {
-"n": "7",
+"n": "8",
 "t": "Baskets in the sand  (+ answer to question 1)",
 "paras": [
 [
@@ -130,7 +176,7 @@
 "tip": "مهم‌ترین اسلاید. پاراگراف دوم همان جواب سؤال اول استاد است؛ جمله‌ی آخر را شمرده بگو."
 },
 {
-"n": "8",
+"n": "9",
 "t": "Correspondence",
 "paras": [
 [
@@ -146,7 +192,7 @@
 "tip": "تلفظ: کارِسپاندِنس."
 },
 {
-"n": "9",
+"n": "10",
 "t": "Materiality",
 "paras": [
 [
@@ -171,7 +217,7 @@
 "tip": ""
 },
 {
-"n": "10",
+"n": "11",
 "t": "The return to alchemy – Metal",
 "paras": [
 [
@@ -190,7 +236,7 @@
 "tip": "تلفظ: اَلکِمی، دیوتِرو-لِرنینگ. اسلاید مال هم‌گروهی است؛ اگر او ارائه می‌کند، فقط هماهنگ کن."
 },
 {
-"n": "11",
+"n": "12",
 "t": "Cultural example – Tapia (Colombia)",
 "paras": [
 [
@@ -205,7 +251,7 @@
 "tip": "این بخش را هم‌گروهی‌ات ارائه می‌کند؛ متن را با او هماهنگ کن."
 },
 {
-"n": "12",
+"n": "13",
 "t": "Cultural example – Çeşm-i Bülbül (Turkey)",
 "paras": [
 [
@@ -219,7 +265,7 @@
 "tip": "تلفظ: چِشمی بولبول. این اسلاید را هم‌گروهی‌ات ارائه می‌کند."
 },
 {
-"n": "13",
+"n": "14",
 "t": "Cultural example – Iran: vaults without centering",
 "paras": [
 [
@@ -251,7 +297,7 @@
 "tip": "این اسلاید خودت است. وقتی به زنجیر می‌رسی، به نقاشی کوچک روی آسمان اشاره کن. جمله‌ی آخر را آرام بگو. تلفظ: سِنتِرینگ، کَمپرِشِن (compression). اگر استاد منبعِ زنجیر را خواست: «The profile of Taq Kasra is very close to a catenary, the shape of a hanging chain.»"
 },
 {
-"n": "14",
+"n": "15",
 "t": "Bending-Active – our own case",
 "paras": [
 [
@@ -272,7 +318,7 @@
 "tip": "این اسلاید خودت است. با عکس Rhino شروع کن، بعد به عکس نهایی اشاره کن. جمله‌ی آخر را آهسته بگو."
 },
 {
-"n": "15",
+"n": "16",
 "t": "From digital intention to material correspondence  (+ answer to question 2)",
 "paras": [
 [
@@ -291,7 +337,7 @@
 "tip": "این همان جواب سؤال دوم استاد است. سؤال روی اسلاید را بپرس، مکث کن، بعد جواب بده."
 },
 {
-"n": "16",
+"n": "17",
 "t": "Drawing as a way of knowing",
 "paras": [
 [
@@ -307,7 +353,43 @@
 "tip": ""
 },
 {
-"n": "17",
+"n": "18",
+"t": "A critical view  (new slide)",
+"paras": [
+[
+"Before we finish, we want to look at Ingold with a critical eye."
+],
+[
+"First, he may <b>romanticise handcraft</b>.",
+"His examples are baskets, string and clay.",
+"He says very little about industry, mass production, labour or money."
+],
+[
+"Second, he <b>plays down design intent</b>.",
+"In real architecture we need drawings, contracts and budgets.",
+"We cannot only follow the material."
+],
+[
+"Third, <b>scale</b>.",
+"A basket is small, and one person can correspond with it.",
+"A building needs many people, machines and years."
+],
+[
+"Fourth, his view comes from a <b>local, northern context</b>, from Scottish beaches and Finnish Lapland, but it is presented as true for all making."
+],
+[
+"Our own pavilion shows a middle way.",
+"The material spoke, and it changed our form.",
+"But we also needed Grasshopper, calculation and a plan.",
+"So it was not design or material.",
+"It was a <b>dialogue</b> between them."
+]
+],
+"fa": "قبل از اینکه تمام کنیم، می‌خواهیم با نگاهی انتقادی به اینگولد نگاه کنیم.<br><br>اول، ممکن است کارِ دستی را «رمانتیک» کند. مثال‌هایش سبد، نخ و گِل است. درباره‌ی صنعت، تولید انبوه، نیروی کار و پول خیلی کم حرف می‌زند.<br><br>دوم، نیت و طرحِ طراح را کم‌اهمیت نشان می‌دهد. در معماری واقعی به نقشه، قرارداد و بودجه احتیاج داریم. نمی‌توانیم فقط دنبالِ ماده برویم.<br><br>سوم، مقیاس. سبد کوچک است و یک نفر می‌تواند با آن «همراهی» کند. یک ساختمان به آدم‌ها، ماشین‌ها و سال‌های زیادی احتیاج دارد.<br><br>چهارم، نگاهش از یک زمینه‌ی محلی و شمالی می‌آید، از ساحل‌های اسکاتلند و لاپلند فنلاند، ولی طوری مطرح می‌شود که انگار برای همه‌ی انواع ساختن درست است.<br><br>پاویون خودمان یک راهِ میانه را نشان می‌دهد. ماده حرف زد و فرم ما را عوض کرد. ولی به گرس‌هاپر، محاسبه و نقشه هم احتیاج داشتیم. پس مسئله «طرح یا ماده» نبود؛ «گفت‌وگو» بین آن دو بود.",
+"tip": "اسلاید تازه (حدود ۱ دقیقه). چهار نقد را با شماره بگو: First, Second, Third, Fourth. جمله‌ی آخر (dialogue) را آرام بگو؛ پلی است به جمله‌ی پایانی اینگولد. تلفظ: رومَنتیسایز، اینتِنت."
+},
+{
+"n": "19",
 "t": "Closing quote (+ spoken line about pyramids)",
 "paras": [
 [
@@ -324,7 +406,7 @@
 "tip": "نگو که «از هم یاد نگرفتند»؛ چغازنبیل زیگورات ایلامی است و از بین‌النهرین اثر گرفته."
 },
 {
-"n": "18",
+"n": "20",
 "t": "References + discussion",
 "paras": [
 [
