@@ -6124,3 +6124,462 @@ wire|سیم، کابل
 word-to-colour|تبدیل کلمه به رنگ
 worldwide|در سراسر دنیا
 yellow|زرد
+aalto|آلتو (دانشگاهی در هلسینکی، فنلاند)
+abroad|خارج از کشور
+academic|دانشگاهی، آکادمیک
+accounted|حساب‌شده، به حساب آمده
+accumulated|جمع‌شده، انباشته
+accumulates|جمع می‌کند، انباشته می‌کند
+accumulation|انباشت، جمع شدن
+actively|فعالانه
+actuating|به حرکت درآوردن (با مکانیزم)
+adds|اضافه می‌کند
+adjust|تنظیم کردن
+agence|(احتمالاً اشتباه ضبط) آژانس
+agendas|برنامه‌های جلسه
+aggression|پرخاشگری
+agreement|توافق‌نامه
+airbox|(احتمالاً اشتباه ضبط) جعبه‌ی هوا
+alcohol|الکل
+alta|(اشتباه ضبط) آلتو (دانشگاه)
+aluminium|آلومینیوم
+aluminum|آلومینیوم
+ambiguous|مبهم، دوپهلو
+analogies|قیاس‌ها، شباهت‌ها
+angrier|عصبانی‌تر
+anthem|سرود (اینجا احتمالاً اشتباه ضبط)
+applying|درخواست دادن، به کار بردن
+appreciated|قدردانی شد
+approaching|نزدیک شدن
+architectonic|معمارانه، ساختاری
+arduino|آردوینو (برد الکترونیکی ساده برای ساخت نمونه)
+arrangement|چیدمان
+attracting|جذب کردن
+attracts|جذب می‌کند
+auslan's|(اشتباه ضبط) Auslandssemester = ترم خارج از کشور
+automation|خودکارسازی
+babies|نوزادها، بچه‌ها
+baby|نوزاد، بچه
+baby-baby|بچه با بچه
+backside|طرف دیگر، جنبه‌ی منفی
+balanced|متعادل
+balling|(اشتباه ضبط) blowing = دمیدن
+barcelona|بارسلونا
+basics|اصول پایه
+beings|موجودات
+bells|زنگ‌ها
+belt|کمربند
+benefit|فایده
+berms-stadmann|(نام مشاور تحصیلی دانشکده، احتمالاً اشتباه ضبط)
+billion|میلیارد
+bills|(اشتباه ضبط) bells = زنگ‌ها
+biomap|نقشه‌ی زیستی
+birth|تولد
+blekinge|بلکینگه (مؤسسه‌ی فناوری در سوئد)
+bläcklingen|(اشتباه ضبط) Blekinge = بلکینگه (دانشگاه در سوئد)
+bots|(اینجا احتمالاً pipes) لوله‌ها
+bottle|بطری
+bought|خرید (گذشته‌ی buy)
+braids|(اشتباه ضبط) breaths = نفس‌ها
+brains|(اشتباه ضبط) breaths = نفس‌ها؛ مغزها
+brainstorming|طوفان فکری، ایده‌پردازی
+branch|شاخه، مسیر
+brilliant|عالی، درخشان
+britain|بریتانیا
+buffalo|بوفالو (دانشگاهی در آمریکا)
+bullying|(اشتباه ضبط) blowing = دمیدن
+bump|برخورد کردن
+bury|دفن کردن
+burying|دفن کردن
+businesses|کسب‌وکارها
+calculating|حساب کردن
+cartons|(اشتباه ضبط) کالسکه‌ها
+cerebents|(اشتباه ضبط) ribbons = روبان‌ها
+certificate|گواهی، مدرک
+chaos|آشوب، هرج‌ومرج
+charts|نمودارها
+chemical|شیمیایی
+chess|شطرنج
+chest|(اینجا: chess) شطرنج؛ سینه
+chicks|(اشتباه ضبط)
+chip|(اشتباه ضبط) چیزی آلومینیومی بزرگ
+chladni|کلادنی (الگوهای شن روی صفحه‌ی لرزان با صدا)
+civilization|تمدن
+claimed|ادعا شد
+coats|(اشتباه ضبط) codes = کدها
+colleach|(اشتباه ضبط، نام مکان)
+communicated|منتقل شد، رسانده شد
+companies|شرکت‌ها
+comprehensible|قابل فهم
+compressor|کمپرسور (دستگاه هوای فشرده)
+compressors|کمپرسورها
+constrained|محدودشده
+constructively|سازنده، به‌شکل سازنده
+continuing|ادامه دادن
+contracts|قراردادها
+conversations|گفتگوها
+convert|تبدیل کردن
+cookies|کلوچه‌ها
+coordinating|هماهنگ کردن
+coordinator|هماهنگ‌کننده
+cornish|(نام یک منتقد، احتمالاً اشتباه ضبط)
+corporation|همکاری (اینجا: cooperation)
+corridor|راهرو
+corrupted|خراب‌شده
+counselor|مشاور
+counted|شمرده شد، حساب شد
+credited|به حساب آمده (واحد درسی)
+credits|واحدهای درسی
+cross|عبور کردن، ضربدر
+currencies|(اشتباه ضبط) گزینه‌ها
+cv|رزومه
+dah|(صدای پرکننده)
+damon|(اشتباه ضبط) daemon = دیمن
+deals|سروکار دارد
+decodable|قابل رمزگشایی
+deduced|کسر شد
+demolish|خراب کردن
+demolishing|خراب کردن
+demonstrated|نشان داده شد
+derping|(اشتباه ضبط) dripping = چکیدن
+diamonds|(اشتباه ضبط) daemons = دیمن‌ها
+dinner|شام
+directing|هدایت کردن
+disabilities|(اشتباه ضبط) possibilities = امکان‌ها
+disclose|(اشتباه ضبط) discuss = بحث کردن
+disease|بیماری (اینجا اشتباه ضبط)
+displays|نمایش می‌دهد؛ صفحه‌ها
+district|محله
+dita|(اشتباه ضبط) DTA = نام رشته
+dodger|(اشتباه ضبط)
+drinks|(اشتباه ضبط) drips = قطره‌ها
+drip|چکیدن، قطره
+dripping|چکیدن
+ebd|(اشتباه ضبط، نام برنامه)
+education|آموزش
+eel|(اشتباه ضبط) Ilm = رود ایلم
+eel's|(اشتباه ضبط) Ilm's = مال ایلم
+eilto|(اشتباه ضبط) Aalto = آلتو
+electromagnetic|الکترومغناطیسی
+electronics|الکترونیک
+elevenlabs|ElevenLabs (سرویس ساخت صدای انسانی با هوش مصنوعی)
+emphasis|تأکید
+encouraging|تشویق کردن
+enrollment|ثبت‌نام
+ensue|پیش آمدن
+erasmus|اراسموس (برنامه‌ی تبادل دانشجویی اروپا)
+error|خطا
+eto|(اشتباه ضبط)
+eu|اتحادیه‌ی اروپا
+euro|یورو
+evaluated|ارزیابی شد
+even-like|(اشتباه ضبط) Eden-like = شبیه عدن
+evenly|(اشتباه ضبط) Eden = عدن
+everybody's|همه هستند
+exceeded|بیشتر شد، فراتر رفت
+expands|گسترش می‌یابد
+expenses|هزینه‌ها
+expensive|گران
+export|صادر کردن، بیرون فرستادن
+falch|(اشتباه ضبط) false = نادرست، ناکوک
+farm|مزرعه (اینجا احتمالاً park)
+files|فایل‌ها
+filled|پر شد
+fillets|(اشتباه ضبط) feels = حس می‌کند
+fills|پر می‌کند
+financing|تأمین مالی
+fired|(اشتباه ضبط) cremated = سوزانده شدن جسد
+flea|کک (flea market = بازار دست‌دوم)
+fluids|(اشتباه ضبط) flutes = نی‌ها
+forced|مجبور
+former|سابق
+fosse|(بخشی از نام مکان)
+fractures|شکستگی‌ها، تکه‌ها
+front-end|ظاهر برنامه
+fuck|(فحش، از تعجب)
+funeral|مراسم خاکسپاری
+gathers|جمع می‌کند
+geocaching|ژئوکشینگ (بازی گنج‌یابی با GPS)
+geotech|(اشتباه ضبط) geocaching = بازی گنج‌یابی
+gift|هدیه (اینجا اشتباه ضبط)
+gossips|غیبت می‌کند، شایعه می‌گوید
+graveyard|قبرستان
+growth|رشد
+guard|نگهبان
+guessing|حدس زدن
+gushions|(اشتباه ضبط) cushions = کوسن‌ها
+hammer|چکش
+hammers|چکش‌ها
+handle|رسیدگی کردن؛ دسته
+harmonic|هماهنگ، هارمونیک
+hearts|(اشتباه ضبط) carts = گاری‌ها
+helsinki|هلسینکی
+hesitant|مردد
+hiding|پنهان کردن
+historian|تاریخ‌دان
+hola|(بخشی از Parkhöhle) غار
+hook|قلاب
+horizontal|افقی
+horror|وحشت
+huh|ها؟
+hurry|عجله
+hätkonner|(اشتباه ضبط، نام برنامه)
+ibt|(نام یک درس)
+ilk|(اشتباه ضبط) Ilm = ایلم
+immersion|غوطه‌وری (اینجا احتمالاً emergent = نوظهور)
+impressed|تحت تأثیر قرار گرفته
+in-country|داخل کشور
+increase|افزایش
+increased|افزایش داد
+increasing|افزایش دادن
+indoors|داخل ساختمان
+infobots|ربات‌های اطلاعات‌ده
+inject|تزریق کردن
+instance|نمونه (for instance = برای مثال)
+institute|مؤسسه
+integration|یکپارچه‌سازی
+integrations|یکپارچه‌سازی‌ها
+intend|قصد داشتن
+intension|(اشتباه ضبط) intention = قصد
+interclip|(اشتباه ضبط) internship = کارآموزی
+internship|کارآموزی
+internships|کارآموزی‌ها
+intonation|لحن صدا
+invert|برعکس کردن
+inward|درون
+isabel|ایزابل (نام)
+isolation|انزوا
+it'll|خواهد (it will)
+iud|(اشتباه ضبط)
+ivar|(اشتباه ضبط)
+jakobskjöfjöf|(اشتباه ضبط) Jacobsfriedhof = یاکوبس‌فریدهوف
+joyful|شاد
+jumped|پرید
+kanish|(نام یک منتقد، احتمالاً اشتباه ضبط)
+karlskrona|کارلسکرونا (شهری در سوئد)
+karma|کارما
+karskrona|(اشتباه ضبط) Karlskrona = کارلسکرونا
+kian|(نام، احتمالاً اشتباه ضبط)
+kicks|(اشتباه ضبط) ضربه‌ها
+konish|(نام یک منتقد، احتمالاً اشتباه ضبط)
+lacking|کم، ناقص
+laps|(بخشی از ElevenLabs)
+legend|راهنمای نقشه؛ افسانه
+legends|راهنماها
+legger|(اشتباه ضبط) ledger = دفتر حساب
+lens|لنز (اینجا احتمالاً length = طول)
+lighted|روشن
+likely|احتمالاً
+lit|روشن (اینجا اشتباه ضبط)
+local|محلی
+locally|به‌صورت محلی
+locate|قرار دادن، پیدا کردن
+lonely|تنها
+low-tech|ساده، کم‌فناوری
+lump|توده (lump sum = مبلغ یکجا)
+ma|(کلمه‌ی ناقص)
+magically|به‌طور جادویی
+magnets|آهنرباها
+mandatory|اجباری
+marjorie|(نام، احتمالاً اشتباه ضبط)
+mask|ماسک
+masked|ماسک‌دار
+masses|(اینجا: masters) کارشناسی ارشد
+mechanically|به‌طور مکانیکی
+mechanism|سازوکار، مکانیزم
+medias|رسانه‌ها، فایل‌ها
+meets|(اینجا means) معنی می‌دهد
+merging|ادغام شدن
+ministry|وزارتخانه
+mist|مه
+mocking|مسخره کردن
+monthly|ماهانه
+months|ماه‌ها
+monumental|یادمانی، عظیم
+moods|حالت‌ها
+morse|مورس (کد مورس)
+motor|موتور
+movations|(اشتباه ضبط) movements = حرکت‌ها
+mows|(اشتباه ضبط) grows = رشد می‌کند
+municipality|شهرداری
+necessity|ضرورت
+netflix|(اشتباه ضبط، نام یک مکان نمایشگاه)
+noisy|پرسروصدا، نامنظم
+nose|بینی
+noticing|متوجه شدن
+octave|اکتاو
+octave's|اکتاو
+offers|پیشنهاد می‌دهد
+operations|(اشتباه ضبط) vibrations = لرزش‌ها
+org|(اشتباه ضبط) organ = ارگ
+organs|ارگ‌ها (ساز کلیسا)؛ اندام‌ها
+orleans|(اشتباه ضبط)
+over-designed|بیش از حد طراحی‌شده
+pants|(اشتباه ضبط) plants = گیاهان
+parka|(بخشی از Parkhöhle)
+parkaholay|(اشتباه ضبط) Parkhöhle = غار پارک
+partnerships|همکاری‌ها
+passively|منفعلانه، بدون کار از طرف کاربر
+passport|گذرنامه
+phrase|(اینجا breath) نفس؛ عبارت
+phrasing|(اشتباه ضبط) breathing = نفس کشیدن
+picky|سخت‌گیر
+pillow|بالش
+plane|صفحه
+planet|(اشتباه ضبط) plenum = پلنوم
+platforms|سامانه‌ها
+plugs|(اشتباه ضبط) blobs = توده‌ها
+poses|(اشتباه ضبط) purposes = هدف‌ها
+possibly|احتمالاً
+pots|گلدان‌ها
+pounds|پوند (پول)
+practicum|کارآموزی عملی
+pre-existing|از قبل موجود
+proactive|پیش‌قدم، فعال
+protocol|روال، پروتکل
+provides|فراهم می‌کند
+psychologically|از نظر روانی
+publicity|تبلیغ، اطلاع‌رسانی
+puzzles|پازل‌ها، معماها
+qas|(اشتباه ضبط)
+queue|صف (اینجا احتمالاً cube)
+ranging|(اشتباه ضبط)
+rate|نرخ
+re-roaring|(اشتباه ضبط) ruin = خرابه
+re-vibrate|(اشتباه ضبط) vibrate = لرزیدن
+reacted|واکنش نشان داد
+reactive|واکنشی
+recognises|تشخیص می‌دهد
+recognized|تشخیص داد
+red-ridden|(اشتباه ضبط)
+reddy|(اشتباه ضبط)
+redesign|دوباره طراحی کردن
+refreshing|تازه‌کننده
+regression|(اشتباه ضبط) progression = پیشرفت
+reject|پس زدن، رد کردن
+reliable|قابل اعتماد
+reliably|به‌طور قابل اعتماد
+rely|تکیه کردن
+rendering|تصویر سه‌بعدی، رندر
+renew|تمدید کردن
+repelling|دفع کردن
+rephrase|دوباره گفتن با کلمات دیگر
+replicate|تکرار کردن، بازسازی کردن
+report|گزارش
+repressed|سرکوب‌شده
+reproduce|بازسازی کردن
+require|نیاز داشتن
+revived|دوباره زنده شد
+ribbons|روبان‌ها، نوارها
+rolling|(اینجا: role) نقش
+root|ریشه
+salamanders|سمندرها
+saturday|شنبه
+scholarship|بورسیه
+scholarships|بورسیه‌ها
+score|امتیاز
+screwed|خراب کرد (محاوره‌ای)
+searching|گشتن
+security|امنیت (social security = تأمین اجتماعی)
+sege|(نام یک مهمان سخنران)
+selection|انتخاب
+selective|گزینشی
+semester's|ترم
+serve|خدمت کردن
+settle|حل کردن
+sexonia|(اشتباه ضبط) Saxony = ایالت زاکسن
+shake|تکان دادن، لرزاندن
+shakes|تکان می‌دهد
+shield|سپر (اینجا اشتباه ضبط)
+shine|تابیدن
+shoe|کفش
+shredding|(اشتباه ضبط) threshold = آستانه
+shuts|می‌بندد، خاموش می‌شود
+shyen|(اشتباه ضبط)
+signature|نشانه، امضا
+silenced|ساکت
+simplistic|بیش از حد ساده
+simulate|شبیه‌سازی کردن
+sink|(اینجا sync) هماهنگ شدن
+skies|(اشتباه ضبط)
+slash|خط مورب (/)، یا
+sleepy|خواب‌آلود
+slope|شیب (اینجا اشتباه ضبط)
+smartwatch|ساعت هوشمند
+soil|خاک
+someone's|مال کسی
+someplace|جایی
+sonic|صوتی
+speciality|غذای مخصوص
+spheres|کره‌ها
+spontaneously|ناگهانی، بدون برنامه
+start-up|شروع
+startup|شرکت نوپا، استارتاپ
+straps|تسمه‌ها
+stroller|کالسکه‌ی بچه
+strollers|کالسکه‌های بچه
+subdivide|تقسیم کردن
+substance|ماده
+sum|مبلغ، جمع
+super-designed|بیش از حد طراحی‌شده
+surgical|(اشتباه ضبط) original = اصلی
+surlaf|(اشتباه ضبط) soul of = روحِ
+surprisingly|به‌طور شگفت‌انگیز
+surveillance|نظارت، مراقبت پنهانی
+swallow|قورت دادن
+sweater|ژاکت
+sweden|سوئد
+swedish|سوئدی
+sync|هماهنگ شدن
+synchronization|همگام‌سازی
+synchronize|همگام کردن
+ta-da|تادا! (صدای نمایش)
+tax|مالیات
+tax-exempt|معاف از مالیات
+taxes|مالیات‌ها
+taxpayer|مالیات‌دهنده
+tdle|(اشتباه ضبط)
+teaches|یاد می‌دهد
+tech|فناوری
+tetrapod|چهارپایه (قطعه‌ی بتنی با چهار شاخه)
+text-to-speech|تبدیل متن به گفتار
+thai|(اشتباه ضبط) ترم
+thickness|ضخامت (اینجا اشتباه ضبط)
+third-semester|ترم سوم
+tie|وصل کردن
+tlingitl|(اشتباه ضبط)
+tomorrow's|فردا
+transcendent|(اشتباه ضبط) transfer = انتقال
+transcript|ریزنمرات
+travelling|سفر کردن
+treasured|(اشتباه ضبط) careful = مراقب
+trolling|اذیت کردن، دست انداختن
+tuesday|سه‌شنبه
+two-sided|دوطرفه
+ultimate|نهایی
+unpredictability|غیرقابل پیش‌بینی بودن
+unstructured|بی‌نظم، بدون ساختار
+update|به‌روزرسانی
+updated|به‌روز شد
+upset|ناراحت
+usb|یو‌اس‌بی
+vibrate|لرزیدن
+village|روستا
+villain|(اشتباه ضبط) visitor = بازدیدکننده
+virus|(اشتباه ضبط) vibe = حس و حال
+vistant|(اشتباه ضبط) visitor = بازدیدکننده
+voiceover|صدای روی تصویر، راوی
+wage|دستمزد
+warmed|گرم نگه داشته شد
+warrant|(اشتباه ضبط)
+watched|تماشا شد، مراقبت شد
+wave|موج
+wherever|هر جا که
+wi-fi|وای‌فای
+widow|(اشتباه ضبط) video = ویدیو
+woken|بیدار شده
+worried|نگران
+yana|یانا (نام)
+yearning|اشتیاق، دلتنگی
+ym|(اشتباه ضبط)
+zoom|بزرگ‌نمایی (zoom out = دور شدن برای دید کلی)
