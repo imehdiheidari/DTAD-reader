@@ -4034,3 +4034,455 @@ spoke|حرف زد (گذشته‌ی speak)
 string|نخ، ریسمان
 sámi|سامی (مردم بومی شمال اروپا)
 teaches|درس می‌دهد
+abilities|توانایی‌ها
+ability|توانایی
+abstraction|انتزاع، ساده‌سازی به فرم‌های کلی
+accident|تصادف، اتفاقی (by accident = تصادفاً)
+accidentally|تصادفی، ناخواسته
+acts|عمل می‌کند؛ کارها، اعمال
+additional|اضافی، بیشتر
+advantage|مزیت
+advantages|مزیت‌ها
+affect|اثر گذاشتن بر
+affected|تحت تأثیر قرار داد
+affects|اثر می‌گذارد
+alive|زنده
+america|آمریکا
+analyzing|تحلیل کردن
+angle|زاویه
+apparatus|دستگاه، ابزار
+appears|ظاهر می‌شود، به نظر می‌رسد
+appointments|قرارها، وقت‌های ملاقات
+appreciate|قدردانی کردن، ارزش قائل شدن
+approximation|تقریب
+artificially|به‌طور مصنوعی
+artist|هنرمند
+assemble|جمع کردن، سوار کردن
+assembled|جمع‌شده، سوارشده
+atomic|اتمی
+awareness|آگاهی
+behaves|رفتار می‌کند
+bits|تکه‌ها
+bored|خسته، حوصله‌سررفته
+bottles|بطری‌ها
+bright|روشن، شاد
+broad|پهن، گسترده
+busy|شلوغ، مشغول
+camera|دوربین
+captured|ثبت‌شده، گرفته‌شده
+carpenter|نجار
+central|مرکزی، اصلی
+ceramics|سرامیک
+certainty|قطعیت
+child|کودک
+chill|سرما
+circular|دایره‌ای
+clarify|روشن کردن
+classes|کلاس‌ها
+closest|نزدیک‌ترین
+coat|کت، پالتو
+coding|کدنویسی
+colleagues|همکاران، هم‌کلاسی‌ها
+collects|جمع می‌کند
+competition|رقابت، مسابقه
+complicated|پیچیده
+concepts|مفهوم‌ها، ایده‌ها
+contents|محتویات
+corners|گوشه‌ها
+count|شمردن
+countries|کشورها
+cracked|ترک‌خورده، شکافته
+craftsmanship|استادکاری، مهارت دستی
+creator|سازنده
+crying|گریه کردن
+cup|فنجان
+curious|کنجکاو
+death|مرگ
+defined|تعریف‌شده
+definition|تعریف
+delete|پاک کردن
+density|تراکم
+depression|افسردگی
+detail|جزئیات
+develops|پیش می‌رود، رشد می‌کند
+dexterity|چابکی دست، مهارت
+differ|فرق داشتن
+differences|تفاوت‌ها
+disadvantages|معایب
+dissertation|رساله، پایان‌نامه
+dog|سگ
+double|دو برابر کردن، تکرار کردن
+drew|کشیدم
+durable|بادوام
+duration|مدت
+easiest|آسان‌ترین
+ending|تمام شدن، پایان
+ephemeral|زودگذر
+erase|پاک کردن
+error|خطا
+exception|استثنا
+expensive|گران
+experimenting|آزمایش کردن
+fascinating|جذاب
+favorite|مورد علاقه
+flexible|انعطاف‌پذیر
+focusing|تمرکز کردن
+fold|تا کردن
+forgot|فراموش کردم
+frames|فریم‌ها، قاب‌ها
+free|رایگان، آزاد
+friction|اصطکاک
+grab|گرفتن، چنگ زدن
+grammar|دستور زبان
+grandma|مادربزرگ
+graph|نمودار
+gravel|شن
+gravitational|گرانشی
+grip|گرفتن، چنگ
+guy|پسر، آدم
+hammer|چکش
+hardness|سختی
+heads|سرها
+height|قد، ارتفاع
+helps|کمک می‌کند
+hey|هی، سلام
+hole|سوراخ، چاله
+honestly|راستش
+hopefully|امیدوارانه، امیدوارم
+impose|تحمیل کردن
+india|هند
+influence|تأثیر
+institution|نهاد، مؤسسه
+insurance|بیمه
+intending|قصد داشتن
+intention|قصد، نیت
+interrelation|ارتباط متقابل
+interweave|درهم بافتن
+invited|دعوت‌شده
+italy|ایتالیا
+judge|قضاوت کردن
+judging|قضاوت
+judgment|حکم، قضاوت
+kid|بچه
+knew|می‌دانست، می‌شناخت
+lecturer's|ـِ استاد
+led|هدایت‌شده
+liked|خوشش آمد
+liquid|مایع (این‌جا احتمالاً: آبجو)
+mad|عصبانی؛ دیوانه
+maintain|حفظ کردن
+majority|اکثریت
+manipulate|دست‌کاری کردن
+manner|روش، شیوه
+manual|دستی
+materialize|مادی کردن، عینیت یافتن
+mess|آشفتگی
+meta|فرا، کلی
+millimeter|میلی‌متر
+mixture|آمیزه
+mock-up|ماکت
+mold|قالب
+mom|مامان
+momentum|تکانه، شتاب
+months|ماه‌ها
+mostly|بیشتر، عمدتاً
+naturally|به‌طور طبیعی
+nonverbal|غیرکلامی
+norms|استانداردها، قواعد
+observed|مشاهده‌شده
+observes|مشاهده می‌کند
+odd|عجیب
+opinions|نظرها
+opposite|مخالف، متضاد
+origami|اوریگامی
+pages|صفحه‌ها
+parallel|موازی
+parameter|پارامتر
+pencils|مدادها
+peninsula|شبه‌جزیره
+phases|مرحله‌ها
+photograph|عکس
+photos|عکس‌ها
+phrase|عبارت
+physically|به‌صورت فیزیکی
+planning|برنامه‌ریزی
+played|بازی کرد
+playing|بازی کردن
+pole|(اینجا احتمالاً: bold، جسورانه)
+presents|ارائه می‌دهد
+printers|پرینترها
+prototypes|نمونه‌های اولیه
+psychologists|روان‌شناس‌ها
+purpose|هدف
+pyramid|هرم
+quotation|نقل‌قول
+raining|باریدن
+ranked|(اینجا احتمالاً «wrong»)
+react|واکنش نشان دادن
+reaction|واکنش
+reference|مرجع
+reflects|فکر می‌کند، بازتاب می‌دهد
+remain|ماندن
+replicate|Replicate (بازارچه‌ی مدل‌های هوش مصنوعی)
+represents|نمایش می‌دهد، نماینده‌ی ... است
+researcher|پژوهشگر
+resist|مقاومت کردن
+responds|واکنش نشان می‌دهد
+review|بازبینی، داوری
+rhino|راینو (نرم‌افزار مدل‌سازی)
+rigid|سخت، انعطاف‌ناپذیر
+rooms|اتاق‌ها
+rotation|چرخش
+selection|انتخاب
+self|خود
+sensitive|حساس
+shared|مشترک
+showed|نشان دادند
+signal|سیگنال، علامت
+sima|سیما (نام)
+simulation|شبیه‌سازی
+simulations|شبیه‌سازی‌ها
+sitter|مدل نقاشی
+sliders|اسلایدرها
+smells|بو می‌کند؛ بوها
+speaker|سخنگو، نماینده
+specified|مشخص‌شده
+speed|سرعت
+sticky|چسبناک
+strength|زور، قدرت
+structured|منظم
+sufficient|کافی
+supports|پشتیبانی می‌کند
+surfaces|سطح‌ها
+taken|گرفته‌شده
+tectonic|ساختاری، تکتونیک
+temperature|دما
+theorist|نظریه‌پرداز
+thinks|فکر می‌کند
+three-dimensional|سه‌بعدی
+timing|زمان‌بندی
+trace|اثر، رد
+transform|تغییر شکل دادن
+transitory|گذرا
+turkish|ترکی
+umbrella|چتر
+understandable|قابل فهم
+unfold|باز شدن، آشکار شدن
+unintended|ناخواسته
+verbal|کلامی
+woods|چوب‌ها
+workflows|گردش‌کارها (مراحل ثابت کاری)
+workmanship|کیفیت ساخت، استادکاری
+worldwide|در سراسر دنیا
+wrap|جمع‌بندی کردن
+a's|(حالت جمع حرف A؛ The Four A's = «چهار A» درس اینگولد: Anthropology, Archaeology, Art, Architecture)
+adapter|مبدل، آداپتور
+adjusts|تنظیم می‌کند، خودش را وفق می‌دهد
+aggregated|تجمیع‌شده، کنار هم جمع‌شده
+alberti|آلبرتی (لئون باتیستا آلبرتی، معمار و نظریه‌پرداز رنسانس ایتالیا)
+albertian|آلبرتیایی (منسوب به آلبرتی؛ «مؤلف بودن آلبرتیایی» = طراح فقط نقشه می‌کشد و دیگران می‌سازند)
+aluminum|آلومینیوم
+angled|زاویه‌دار، کج‌شده
+appearances|ظاهرها، نمودها
+aramid|(اشتباه شنیداری rammed = کوبیده؛ rammed earth wall = دیوار چینه / خاک کوبیده)
+archeology|باستان‌شناسی
+ascribe|نسبت دادن (معنایی را به چیزی)
+assemblies|مجموعه‌ها، سرهم‌بندی‌ها (اجزای سوار‌شده)
+australia|استرالیا
+batches|دسته‌ها، بچ‌ها (هر نوبت تولید)
+bedrooms|اتاق‌خواب‌ها
+beings|موجودات (human beings = انسان‌ها)
+bending|خم کردن، خمش (bending-active = سازه‌ی خمشی‌فعال)
+beverage|نوشیدنی
+bi-directional|دوجهته
+birth|تولد، پیدایش
+bolts|پیچ‌ومهره‌ها
+bomb|بمب
+breed|پرورش دادن، نژاد
+brunelchi|(اشتباه شنیداری Brunelleschi؛ برونلسکی، معمار رنسانس، سازنده‌ی گنبد فلورانس)
+cans|قوطی‌ها
+carper|(اشتباه شنیداری carver = حکاک، کنده‌کار؛ wood carver = منبت‌کار)
+chasians|(اشتباه شنیداری artisans = صنعتگران، پیشه‌وران)
+chechny|(اشتباه شنیداری Çeşm-i Bülbül «چشم بلبل»، شیشه‌گری سنتی ترکیه با رشته‌های رنگی)
+chemical|شیمیایی
+chocolate|شکلات
+claims|ادعاها
+clauses|بندها، شرط‌ها
+clips|گیره‌ها
+cmc|(اشتباه شنیداری CNC = ماشین‌کاری کامپیوتری)
+co-working|کار اشتراکی (فضای کار مشترک)
+colder|سردتر
+compacting|متراکم کردن، کوبیدن (خاک)
+compiles|گردآوری می‌کند، کامپایل می‌کند
+conditioning|شرط‌گذاری، تأثیر گذاشتن بر (چیزی)
+conducting|انجام دادن (پژوهش)، هدایت کردن
+construction-based|مبتنی بر ساخت
+constructivism|برساخت‌گرایی (این ایده که دانش و واقعیت را ما می‌سازیم)
+contractor|پیمانکار
+counted|شمرد، شمرده‌شده
+coyotes|(احتمالاً اشتباه شنیداری؛ بافنده/weaver)
+cradle|گهواره
+craftsmen|صنعتگران، استادکاران
+craftspeople|صنعتگران، پیشه‌وران
+cups|فنجان‌ها، لیوان‌ها
+dandy|خوش‌پوش، (عامیانه) عالی
+definitions|تعریف‌ها
+deformation|تغییر شکل، کج‌وکوله شدن
+deviates|منحرف می‌شود، فاصله می‌گیرد
+deviations|انحراف‌ها، اختلاف‌ها (با طرح)
+digitally|به‌صورت دیجیتال
+directional|جهت‌دار
+disadvantage|عیب، نقطه‌ضعف
+downsized|کوچک‌شده
+drum|طبل (اینجا اشتباه شنیداری rammed)
+dry|خشک، خشک شدن
+efforts|تلاش‌ها
+emerged|پدید آمد، ظاهر شد
+entanglements|درهم‌تنیدگی‌ها
+erased|پاک شد، پاک‌شده
+evolvement|تکامل، روند رشد
+extrude|اکسترود کردن (بیرون دادن مواد از نازل)
+fabrication-based|مبتنی بر ساخت دیجیتال
+fired|پخته‌شده در کوره (سفال)، اخراج‌شده
+fissure|ترک، شکاف
+fitted|جا افتاد، نصب‌شده
+flattening|صاف کردن، پهن کردن
+folded|تاشده
+folding|تا کردن
+functioning|کارکرد، کار کردن
+g-code|جی‌کد (زبان فرمان دستگاه‌های CNC و پرینتر سه‌بعدی)
+geometries|هندسه‌ها
+glassmaking|شیشه‌گری
+glitches|خطاهای کوچک، اشکال‌ها
+golds|(اشتباه شنیداری Ingold's = مال اینگولد)
+grouped|گروه‌بندی‌شده
+guitar|گیتار
+gutenberg|گوتنبرگ (مخترع چاپ)
+hands-on|عملی، با دست
+helix|مارپیچ (فنری)
+hitting|ضربه زدن
+holomorphism|(اشتباه شنیداری hylomorphism = هیلومورفیسم، مدل «فرم روی ماده»)
+humid|مرطوب، شرجی
+hurry|عجله
+hyl|(اشتباه شنیداری hyle = ماده، به یونانی)
+imported|وارداتی، وارد‌شده
+industrialization|صنعتی شدن
+industrialized|صنعتی‌شده
+influences|تأثیرها، تأثیر می‌گذارد
+ingo|(اشتباه شنیداری Ingold = اینگولد)
+intensities|شدت‌ها
+interchanges|تبادل‌ها
+interlocking|درهم‌قفل‌شونده
+iphone|آیفون
+isabella|ایزابلا (هم‌گروهی مهدی در ارائه)
+isolations|(اینجا: لایه‌های عایق/جداکننده)
+iterated|تکرارشده (دور به دور اصلاح‌شده)
+iterative|تکراری، چرخه‌ای (طراحی دور به دور)
+kannach|(احتمالاً اسم یک نظریه‌پرداز، شاید اشتباه شنیداری)
+krippendorf|کریپندورف (کلاوس کریپندورف، نظریه‌پرداز طراحی و معنا)
+lighter|سبک‌تر، روشن‌تر، فندک
+loose|شل، آزاد
+macbook|مک‌بوک
+maker's|مال سازنده
+makings|ساختن‌ها
+manhattan|منهتن (Manhattan Project = پروژه‌ی ساخت بمب اتم)
+manipulating|دستکاری کردن
+material-based|مبتنی بر ماده
+matthew|متیو (اسم)
+mcculloch|(احتمالاً McCullough؛ مالکوم مک‌کالو، نویسنده‌ی Abstracting Craft)
+melted|ذوب‌شده
+methodologies|روش‌شناسی‌ها
+michelangelo|میکل‌آنژ
+mid-term|میان‌ترم
+milone|(اسم؛ احتمالاً اشتباه شنیداری)
+minorities|اقلیت‌ها
+molds|قالب‌ها
+mono-directional|یک‌جهته
+non-plan|بدون نقشه
+non-standard|غیراستاندارد
+non-verbal|غیرکلامی
+occurs|رخ می‌دهد
+ornament|تزئین
+outdated|قدیمی، منسوخ
+phenomenological|پدیدارشناختی
+phenomenologist|پدیدارشناس
+philippa|فیلیپا (اسم)
+photographers|عکاس‌ها
+photography|عکاسی
+planar|صفحه‌ای، تخت
+plane|صفحه، هواپیما
+planner|برنامه‌ریز
+poles|قطب‌ها، تیرک‌ها
+poll|نظرسنجی، (اینجا) قطب
+posing|مطرح کردن (سؤال)
+post-phenomenology|پساپدیدارشناسی (بررسی رابطه‌ی انسان و تکنولوژی)
+practice-based|مبتنی بر عمل
+prices|قیمت‌ها
+prints|چاپ‌ها، پرینت‌ها
+process-related|مربوط به فرایند
+processual|فرایندی
+prone|مستعد (prone to tipping = مستعد واژگون شدن)
+pye|پای (دیوید پای، نویسنده‌ی The Nature and Art of Workmanship)
+pye's|مال دیوید پای
+rainy|بارانی
+re-law|(احتمالاً اشتباه شنیداری؛ شاید reformulate = دوباره بیان کردن)
+reciprocal|متقابل، دوسویه
+reconsider|بازنگری کردن
+rectangle|مستطیل
+redesign|بازطراحی
+redid|دوباره انجام داد
+regions|مناطق
+reinforced|مسلح، تقویت‌شده
+replan|دوباره برنامه‌ریزی کردن
+rheology|رئولوژی (علم جریان و تغییر شکل مواد)
+risky|پرخطر
+robotically|با ربات
+robotics|رباتیک
+rockmanship|(اشتباه شنیداری workmanship = مهارت ساخت، استادکاری)
+roman|رومی
+romanticism|رمانتیسم
+romanticized|آرمانی‌شده، رمانتیک جلوه داده‌شده
+rotates|می‌چرخد
+ruler|خط‌کش، فرمانروا
+scarf|شال‌گردن
+scissors|قیچی
+screws|پیچ‌ها
+seating|نشیمن
+self-supporting|خودایستا (بدون تکیه‌گاه/قالب)
+semantic|معنایی
+semantics|معناشناسی
+semiotics|نشانه‌شناسی
+serves|خدمت می‌کند، به کار می‌آید
+shifted|جابه‌جا شد، تغییر کرد
+shifts|تغییرها، جابه‌جایی‌ها
+shoulder|شانه
+similarities|شباهت‌ها
+simplistic|ساده‌انگارانه
+slicing|برش‌زنی (اسلایس کردن مدل برای پرینت سه‌بعدی)
+sliding|کشویی، لغزنده
+smooth|صاف، نرم
+softer|نرم‌تر
+spiralized|مارپیچی‌شده
+step-by-step|گام‌به‌گام
+straps|بندها، تسمه‌ها
+stretches|کش می‌آید، امتداد می‌یابد
+subjective|ذهنی، شخصی
+subsequent|بعدی
+suggests|پیشنهاد می‌کند، نشان می‌دهد
+superficial|سطحی
+sustainable|پایدار
+tape|نوار چسب
+tear|پاره کردن، اشک
+theorists|نظریه‌پردازان
+tiled|کاشی‌شده، (اینجا) ردیف‌چین
+tipping|واژگون شدن
+two-dimensional|دوبعدی
+unshape|(احتمالاً «شکل را تعیین نکرد»؛ un-shape)
+usb-c|یو‌اس‌بی سی
+uvillary|(اشتباه شنیداری نامشخص)
+variants|گونه‌ها، نسخه‌ها
+vibri|(اشتباه شنیداری Bülbül؛ Çeşm-i Bülbül = چشم بلبل، شیشه‌گری ترکی)
+wasp|زنبور؛ (اینجا احتمالاً اشتباه شنیداری)
+weekend|آخر هفته
+weld|جوش دادن
+workables|(احتمالاً اشتباه شنیداری workflows = روند کارها)
