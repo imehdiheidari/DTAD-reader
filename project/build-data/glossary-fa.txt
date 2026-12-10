@@ -6583,3 +6583,94 @@ yana|یانا (نام)
 yearning|اشتیاق، دلتنگی
 ym|(اشتباه ضبط)
 zoom|بزرگ‌نمایی (zoom out = دور شدن برای دید کلی)
+absence|غیاب، نبودن
+abundant|فراوان، بیش از اندازه
+adapts|خود را وفق می‌دهد، سازگار می‌شود
+addressed|پرداختند به، مطرح کردند
+allows|اجازه می‌دهد، امکان می‌دهد
+analogy|تشبیه، قیاس، شباهت
+archetype|کهن‌الگو، نمونه‌ی اصلی
+associations|تداعی‌ها، چیزهایی که به ذهن می‌آید
+back-and-forth|رفت‌وبرگشت
+behaved|رفتار کرد
+blade|تیغه (Blade Runner = نام فیلم)
+bot|ربات (برنامه‌ی خودکار)
+brain-in-a-tank|مغز در تانک/خمره (آزمایش ذهنی فلسفی)
+bystanders|تماشاگران، کسانی که کنار ایستاده‌اند
+compares|مقایسه می‌کند
+conversational|گفتگویی، مربوط به گفتگو
+cunningham|کانینگهام (مرس کانینگهام، طراح رقص)
+cushy|نرم و راحت
+dancer|رقصنده
+dancers|رقصنده‌ها
+dancing|رقصیدن
+deadlines|مهلت‌ها
+dichotomic|دوقطبی، دوگانه (سیاه و سفید)
+differentiating|تفاوت گذاشتن، از هم جدا کردن
+dogville|داگویل (فیلم لارس فون تریر)
+doubting|شک کردن
+enacts|اجرا می‌کند، به عمل درمی‌آورد
+enlightened|روشن‌شده، بیدار (اینجا احتمالاً اشتباه ضبط)
+exhibiting|نمایش دادن (در نمایشگاه)
+films|فیلم‌ها
+folded|تاشده
+forwards|به جلو (backwards and forwards = رفت‌وبرگشت)
+french|فرانسوی
+geometries|هندسه‌ها، شکل‌ها
+interactivity|تعامل‌پذیری
+iterated|تکرار و بهتر شده (چند دور اصلاح شده)
+iterative|تکراری و مرحله‌به‌مرحله (هر دور بهتر)
+laughter|خنده
+laying|دراز کشیدن (درستش lying down)
+leads|منجر می‌شود، می‌رساند
+linearly|خطی، پشت سر هم
+lower|پایین‌تر
+luxembourg|لوکزامبورگ (کشور)
+mapped|نگاشته‌شده (projection mapped = پروجکشن روی شکل اشیا)
+mentions|اشاره می‌کند
+merce|مرس (نام)
+out-completes|بهتر از ... کار را تمام می‌کند
+out-performs|بهتر از ... عمل می‌کند
+over-promise|بیش از حد قول دادن
+parental|والدین (parental leave = مرخصی والدین)
+parreno|پارنو (فیلیپ پارنو، هنرمند)
+pask's|مالِ پسک (گوردون پسک)
+paula|پائولا (نام)
+percentage|درصد
+permission|اجازه
+philippe|فیلیپ (نام)
+physics|فیزیک
+picking|برداشتن، انتخاب کردن (picking up = گرفتن و ادامه دادن)
+predicted|پیش‌بینی‌شده
+proposition|پیشنهاد (طراحی)
+propositional|پیشنهادی، دارای پیشنهاد
+propositions|پیشنهادها
+props|وسایل صحنه
+proved|ثابت کردند
+recombined|دوباره ترکیب کرد
+reduction|کاهش، ساده‌سازی (رسیدن به اصل)
+reenactment|بازاجرا، دوباره اجرا کردن
+remark|نکته، اظهار نظر
+repeats|تکرار می‌کند
+replayed|دوباره پخش کرد
+rounds|دورها
+runner|دونده (Blade Runner = نام فیلم)
+scores|نمره‌ها، امتیازها
+sculptor|مجسمه‌ساز
+skilled|ماهر
+slogan|شعار
+soft|نرم
+static|ثابت، بی‌حرکت
+steel|فولاد
+strunden|اشتروندن (پائولا اشتروندن، معمار)
+strunden's|مالِ اشتروندن
+tabletop|روی میز (نسخه‌ی میزی)
+tank|تانک، مخزن، خمره
+tease|بیرون کشیدن (tease out = کم‌کم بیرون آوردن)
+thanked|تشکر کرد
+thomas's|مالِ توماس
+unable|ناتوان، نتوانستن
+underneath|زیر، در زیرِ
+variations|حالت‌های مختلف
+visceral|عمیقاً حسی، از ته وجود
+willingness|تمایل، آمادگی
