@@ -4486,3 +4486,314 @@ wasp|زنبور؛ (اینجا احتمالاً اشتباه شنیداری)
 weekend|آخر هفته
 weld|جوش دادن
 workables|(احتمالاً اشتباه شنیداری workflows = روند کارها)
+according|بر اساس، طبق
+adapting|سازگار شدن، تطبیق دادن
+aesthetical|زیبایی‌شناختی
+agreed|توافق شده، پذیرفته
+ancient|باستانی، خیلی قدیمی
+arms|دست‌ها، بازوها
+assuming|با فرض این‌که
+belongs|تعلق دارد
+blackouts|بیهوشی‌ها، تاریک شدن‌های ناگهانی
+calling|صدا زدن
+cameras|دوربین‌ها
+capital|سرمایه
+cards|کارت‌ها
+cat|گربه
+caught|گرفت، گرفته‌شده (گذشته‌ی catch)
+chances|شانس‌ها، احتمال‌ها
+characters|شخصیت‌ها
+chinese|چینی
+choices|انتخاب‌ها
+cinema|سینما
+click|کلیک کردن
+coffee|قهوه
+column|ستون
+connects|وصل می‌کند
+consuming|مصرف کردن
+controlling|کنترل‌کننده
+controls|کنترل‌ها
+credits|اعتبار (پولی)
+cubes|مکعب‌ها
+dad's|مال پدر (این‌جا اشتباه شنیده‌شده: that place، آن مکان)
+destroyed|نابودشده
+difficulty|سختی، دشواری
+domain|قلمرو
+dots|نقطه‌ها
+dreaming|خواب دیدن
+dreams|خواب می‌بیند؛ رویاها
+drop|انداختن، گذاشتن
+due|به خاطرِ (due to)
+emotions|احساسات
+energies|انرژی‌ها
+europe|اروپا
+everywhere|همه‌جا
+explanation|توضیح
+fall|افتادن (fall silent = ساکت شدن)
+families|خانواده‌ها
+fan|طرفدار
+feature|ویژگی
+features|ویژگی‌ها
+feed|غذا دادن
+fight|جنگیدن
+flies|پرواز می‌کند
+flying|پرنده، در حال پرواز
+footprints|ردپاها
+gone|رفته
+graduated|فارغ‌التحصیل شدم
+himself|خودش
+hit|برخورد کردن، زدن
+imagined|تصور کرد
+imagines|تصور می‌کند
+inconsistencies|ناهمخوانی‌ها
+internet|اینترنت
+jobs|کارها
+kept|نگه داشتند
+keywords|کلیدواژه‌ها
+kill|کشتن
+leg|پا
+legs|پاها (اینجا احتمالاً «lives»)
+letter|نامه، حرف (اینجا احتمالاً «later»)
+mary|مری
+mensa|مِنسا
+mirror|آینه
+movie|فیلم
+movies|فیلم‌ها
+narratives|روایت‌ها
+offer|پیشنهاد دادن
+oil|نفت
+opens|باز می‌کند
+overruling|این‌جا: blurring، محو شدن
+owning|مالک بودن
+parent|والد (پدر یا مادر)
+paying|پرداختن
+peace|صلح، آرامش
+peaceful|آرام، صلح‌آمیز
+photographs|عکس‌ها
+pictures|تصویرها
+playful|بازیگوش
+poem|شعر
+pointing|اشاره کردن
+poor|فقیر
+population|جمعیت
+precise|دقیق
+price|قیمت
+private|خصوصی
+provided|فراهم‌شده
+pull|کشیدن
+purple|بنفش
+questioning|سؤال کردن
+realities|واقعیت‌ها
+rebuilding|بازسازی
+relates|ربط دارد
+remembering|به یاد آوردن
+replace|جایگزین کردن
+replaced|جایگزین‌شده
+report|گزارش
+restrictions|محدودیت‌ها
+rich|ثروتمند؛ غنی
+ruling|(خرابه، اشتباه ضبط)
+runs|اجرا می‌شود
+scenarios|سناریوها
+selecting|انتخاب کردن
+sell|(اینجا احتمالاً «soul»: روح)
+servers|سرورها
+shop|مغازه
+sketched|طراحی کردید
+sketching|طرح اولیه زدن
+split|تقسیم کردن
+steal|دزدیدن
+stopped|ایستاد، تمام کرد
+suggest|پیشنهاد کردن
+today's|امروز
+tooling|ابزارها
+tracks|مسیرها
+travel|سفر کردن
+treatments|پردازش‌ها
+trick|ترفند؛ (این‌جا: track، مسیر)
+trust|اعتماد
+turning|برگرداندن
+uh|اِه
+vote|(نامفهوم)
+yep|آره
+younger|جوان‌تر
+ac|AC (کوتاه‌شدهٔ کولر یا جریان برق متناوب)
+alice|آلیس (نام؛ آلیس در سرزمین عجایب)
+anytake|(کلمهٔ نامفهوم در ضبط)
+april|آوریل
+atm|خودپرداز
+auger|آگر (James Auger، طراح و نویسندهٔ طراحی گمانه‌زن)
+author's|مالِ نویسنده
+avatar|آواتار، تصویر مجازیِ شخص
+bank|بانک
+banned|ممنوع‌شده
+banning|ممنوع کردن
+barbie|باربی (فیلم و عروسک)
+basta|بخشی از نام «تل بسطه» (شهر باستانی مصر)
+bastet|باستت، الههٔ گربهٔ مصر باستان
+battery|باتری
+biobred|(کلمهٔ نامفهوم در ضبط؛ شاید bio-bread)
+boosted|تقویت‌شده
+brains|مغزها
+brazilian|برزیلی
+bucks|دلارها (عامیانه)
+cabinets|کابینت‌ها، کمدها
+cafe|کافه
+capitalizing|بهره بردن از
+capturing|گرفتن، ثبت کردن
+cat's|مالِ گربه
+cats|گربه‌ها
+celsius|سانتی‌گراد
+chronologically|به ترتیب زمانی
+cinemas|سینماها
+city-wide|در کل شهر
+clever|باهوش، زیرک
+coded|کدگذاری‌شده
+compelling|قانع‌کننده، گیرا
+comprised|تشکیل‌شده از
+compromising|کوتاه آمدن، سازش کردن
+coning|(نامفهوم؛ شاید coming)
+contagion|سرایت؛ نام فیلم «شیوع» (۲۰۱۱)
+corrector|اصلاح‌کننده
+corrupted|فاسدشده، خراب‌شده
+covid|کووید، کرونا
+craving|میل شدید، هوس
+creations|ساخته‌ها، آفریده‌ها
+currencies|ارزها، پول‌ها
+delivered|تحویل داده‌شده
+depictions|تصویرها، نمایش‌ها
+designada|(نامفهوم در ضبط؛ احتمالاً بازی با کلمهٔ design)
+designally|از راه طراحی
+designating|نام‌گذاری کردن، معنا دادن
+designo|دیزنیو (disegno ایتالیایی: طرح، نقشه)
+dis-variations|(نامفهوم در ضبط)
+disabilities|معلولیت‌ها
+drama|نمایش، درام
+dune|«تلماسه» (فیلم Dune)
+earn|درآمد داشتن، به دست آوردن
+earth's|مالِ زمین
+egyptians|مصری‌ها
+embarrassing|خجالت‌آور
+ensured|تضمین‌شده
+episode|قسمت (سریال)
+epistemologic|معرفت‌شناختی
+eu|اتحادیهٔ اروپا
+european|اروپایی
+expenses|هزینه‌ها
+fact-based|بر پایهٔ واقعیت
+fantasizing|خیال‌پردازی کردن
+fat|چاق؛ چربی
+fears|ترس‌ها
+fell|افتاد
+fictionalization|داستانی کردن
+fictionalize|به داستان تبدیل کردن
+fictions|داستان‌ها، خیال‌ها
+fireworks|آتش‌بازی
+fourier|فوریه (Charles Fourier، آرمان‌شهرگرای فرانسوی)
+french|فرانسوی
+funded|تأمین مالی‌شده
+funds|بودجه، پول
+furnitures|مبلمان (شکل نادرستِ furniture)
+futureize|آینده‌ای کردن (کلمهٔ ساختگی)
+gift|هدیه
+graspable|قابل فهم، قابل لمس
+grasped|فهمید، درک کرد
+group's|مالِ گروه
+group-work|کار گروهی
+hackers|هکرها
+hates|متنفر است
+high-grid|(نامفهوم در ضبط؛ شاید high-tech)
+holiday|تعطیلات
+holidays|تعطیلات
+ids|کارت‌های شناسایی
+in-game|درون بازی
+inner-sexual|(نامفهوم در ضبط؛ شاید intersectional)
+ipad|آی‌پد
+joke-like|شبیه شوخی
+judged|قضاوت‌شده
+jumped|پرید
+jurassic|ژوراسیک (فیلم «دنیای ژوراسیک»)
+kapoor|کاپور (نام؛ احتمالاً میچیو کاکو، فیزیک‌دان)
+ken|کن (شخصیت فیلم باربی)
+knee|زانو
+lawrent|(نامفهوم در ضبط)
+lawyer|وکیل
+lazy|تنبل
+ledoux|لدو (Claude-Nicolas Ledoux، معمار آرمان‌شهری فرانسوی)
+librarians|کتابدارها
+lined|ردیف‌شده
+loans|وام‌ها
+mechanisms|سازوکارها
+mega-mind|ابرمغز
+melbourne|ملبورن
+micro-statements|متن‌های کوتاهِ شخصی (کار پایانی درس)
+mike|مایک (استاد Michael)
+misha|میشا (نام؛ احتمالاً میچیو کاکو)
+morris|موریس (William Morris، طراح و سوسیالیست انگلیسی)
+moscow|مسکو
+mystery|معما، راز
+nerves|اعصاب
+no-go|ممنوع، غیرقابل قبول
+non-infrastructure|غیرزیرساختی
+oceans|اقیانوس‌ها
+overlaps|هم‌پوشانی‌ها
+packing|بسته‌بندی کردن، جمع کردن وسایل
+passports|گذرنامه‌ها
+peoples|ملت‌ها، مردمان
+pereast|(نامفهوم در ضبط)
+planet|سیاره
+pollution|آلودگی
+precautions|احتیاط‌ها
+pretending|وانمود کردن
+producers|تولیدکنندگان
+raising|بالا بردن؛ مطرح کردن
+rasa|(از tabula rasa: لوح سفید)
+rating|امتیازدهی
+rd|(سوم، در «3rd»)
+recessions|رکودهای اقتصادی
+reconfertilization|(نامفهوم در ضبط؛ شاید reconceptualization: بازتعریف)
+recorder|ضبط‌صوت
+regards|سلام و احترام
+rehearsed|تمرین‌شده
+remarks|نکته‌ها، اظهارنظرها
+responsibilities|مسئولیت‌ها
+revealed|آشکار شد
+revising|بازبینی کردن
+scientist|دانشمند
+scraps|تکه‌ها، خرده‌ها
+scratches|خراش می‌دهد، چنگ می‌زند
+sentenced|محکوم‌شده
+shutdowns|تعطیلی‌ها، خاموشی‌ها
+sleepless|بی‌خواب
+smartwatches|ساعت‌های هوشمند
+smoking|سیگار کشیدن
+sofas|مبل‌ها
+sold|فروخته‌شده
+someone's|مالِ کسی
+sorts|انواع، جورها
+spending|خرج کردن
+spends|خرج می‌کند؛ می‌گذراند
+spreads|پخش می‌شود
+stars|ستاره‌ها
+sum|جمع، مجموع
+sunglasses|عینک آفتابی
+supreme|عالی، برتر
+tabula|(از tabula rasa: لوح سفید، شروع از صفر)
+tanks|مخزن‌ها؛ تانک‌ها
+that'd|that would (آن می‌شد)
+they'll|آن‌ها خواهند
+thirteen|سیزده
+thrones|تخت‌های پادشاهی (سریال «بازی تاج و تخت»)
+tosca|(نام کارت؛ نامفهوم در ضبط)
+twenty-two|بیست و دو
+uber|اوبر (تاکسی اینترنتی)
+uk|بریتانیا
+wall-e|وال-ای (انیمیشن پیکسار)
+warming|گرم شدن (گرمایش زمین)
+we'd|ما می‌خواستیم / ما می‌بودیم
+weirdo|آدم عجیب‌غریب
+wider|گسترده‌تر
+william|ویلیام (نام)
+wonderland|سرزمین عجایب
+young|جوان
+zealand|زلاند (نیوزیلند)

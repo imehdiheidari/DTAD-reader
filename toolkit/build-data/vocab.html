@@ -111,8 +111,10 @@
   }
   function classSay(x,btn,msg){
     stopAll(); const parts=CA&&CA.sessions[x.sid]; if(!parts){msg('صدای کلاس برای این جلسه نیست.');return;}
-    const k=Math.floor(x.t/CA.chunk), off=x.t-k*CA.chunk;
-    au=new Audio(CA.base+'class-audio/'+parts[0].dir+'/'+String(k).padStart(3,'0')+'.mp3'); const a=au;
+    // x.t counts from the start of the whole class: a recording in several parts continues where the last one ended
+    let t=x.t, pi=0; while(pi<parts.length-1&&t>=parts[pi].dur){t-=parts[pi].dur;pi++;}
+    const k=Math.floor(t/CA.chunk), off=t-k*CA.chunk;
+    au=new Audio(CA.base+'class-audio/'+parts[pi].dir+'/'+String(k).padStart(3,'0')+'.mp3'); const a=au;
     btn.classList.add('on'); msg('در حال بارگیری صدای کلاس…');
     a.addEventListener('loadedmetadata',()=>{a.currentTime=Math.min(off,Math.max(0,a.duration-1));});
     a.addEventListener('playing',()=>{msg(''); clearTimeout(auTimer); auTimer=setTimeout(()=>{a.pause();btn.classList.remove('on');},9000);});
