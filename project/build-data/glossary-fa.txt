@@ -6674,3 +6674,443 @@ underneath|زیر، در زیرِ
 variations|حالت‌های مختلف
 visceral|عمیقاً حسی، از ته وجود
 willingness|تمایل، آمادگی
+advanced|پیشرفته
+advices|توصیه‌ها (شکل غلط رایج؛ درستش advice)
+affected|تحت تأثیر قرار گرفته
+agrees|موافق است
+ai-agents|عامل‌های هوش مصنوعی
+ai-generated|ساخته‌شده با هوش مصنوعی
+alan|آلن (آلن تورینگ، دانشمند کامپیوتر)
+amazed|شگفت‌زده
+ambiguity|ابهام، چندپهلو بودن
+amounts|مقدارها
+analysed|تحلیل کرد
+angle|زاویه
+annoy|آزار دادن، کلافه کردن
+appealing|جذاب، وسوسه‌کننده
+arc-agi|ARC-AGI (آزمونی برای سنجیدن هوش عمومی مدل‌ها با بازی‌های بی‌قانون)
+archicad|آرکی‌کد (نرم‌افزار نقشه‌کشی معماری)
+architect's|مالِ معمار
+arithmetic|حساب (جمع و ضرب)
+arm|بازو (robotic arm = بازوی رباتیک)
+array|آرایه، ردیف
+arthur|آرتور (آرتور سی. کلارک، نویسنده‌ی علمی‌تخیلی)
+articles|مقاله‌ها
+artisans|صنعتگران، پیشه‌وران
+artist's|مالِ هنرمند
+assistants|دستیارها
+assurance|اطمینان (quality assurance = کنترل کیفیت)
+attacks|حمله‌ها
+authorize|مجوز دادن
+autocad|اتوکد (نرم‌افزار نقشه‌کشی)
+bachelor's|کارشناسی (لیسانس)
+beaten|شکست‌خورده، رد شده (آزمون)
+benchmark|آزمون سنجش، معیار مقایسه
+benchmarks|آزمون‌های سنجش
+bezos|بزوس (جف بزوس، بنیان‌گذار آمازون)
+billions|میلیاردها
+bim|BIM (مدل‌سازی اطلاعات ساختمان)
+biometrical|زیستی‌سنجی (نشانه‌های بدن)
+blame|سرزنش کردن، تقصیر را گردن کسی انداختن
+blamed|سرزنش کرد
+blaming|سرزنش کردن
+blends|درهم می‌آمیزد
+blog|وبلاگ
+branding|برندسازی
+builder|سازنده
+bulb|لامپ (light bulb)
+bullet|گلوله (bullet points = فهرست نکته‌ای)
+bureaucratic|اداری، بوروکراتیک
+busier|پرمشغله‌تر
+busy|سرگرم، پرمشغله
+by-product|محصول جانبی
+by-products|محصول‌های جانبی
+cabin|کلبه
+cad|کد (نقشه‌کشی با کامپیوتر)
+cafe|کافه
+cafes|کافه‌ها
+café|کافه
+capacities|توانایی‌ها، ظرفیت‌ها
+captcha|کپچا (آزمون «من ربات نیستم»)
+captchas|کپچاها
+capturing|گرفتن، ثبت کردن
+cardboard|مقوا
+cares|اهمیت می‌دهد (who cares = چه اهمیتی دارد)
+ceramic|سرامیکی
+ceramics|سرامیک، سفالگری
+chain|زنجیره
+chatgpt|چت‌جی‌پی‌تی (یک هوش مصنوعی گفتگو)
+choreography|طراحی حرکت (مسیر و حرکت آدم‌ها در فضا)
+chores|کارهای خانه
+churches|کلیساها
+clarke's|مالِ کلارک
+claude|کلود (هوش مصنوعی شرکت Anthropic)
+client's|مالِ کارفرما
+co-worker|همکار
+coffees|فنجان‌های قهوه
+coffin|تابوت
+compete|رقابت کردن
+competence|توانایی، شایستگی
+competing|رقابت کردن
+complain|شکایت کردن، گله کردن
+complained|شکایت کرد
+concretely|به‌طور مشخص و ملموس
+confront|روبه‌رو شدن، مقابله کردن
+confuse|گیج کردن
+consciously|آگاهانه
+consumption|مصرف
+continues|ادامه می‌دهد
+contradict|ضد چیزی گفتن، نقض کردن
+contradicting|متضاد، ناسازگار
+contribution|سهم، مشارکت
+controversial|بحث‌برانگیز
+convince|قانع کردن
+convincing|قانع‌کننده
+cop|COP (کنفرانس سالانه‌ی آب‌وهوای سازمان ملل)
+copying|کپی کردن
+corruption|فساد
+craftman's|مالِ صنعتگر
+creatively|خلاقانه
+creeped|ترسیدند (creeped out = مور مورشان شد)
+crime|جرم، جنایت
+crimes|جنایت‌ها
+criminal|مجرم، جنایتکار
+criticised|نقد شد، سرزنش شد
+criticism|انتقاد، نقد
+cups|فنجان‌ها
+dashboard|داشبورد (صفحه‌ی نمایش اطلاعات)
+debated|بحث کردند
+deceptive|فریبنده
+decision-making|تصمیم‌گیری
+decreasing|کم کردن، کاهش
+delete|پاک کردن
+democratising|همگانی کردن (دموکراتیک کردن)
+democratizing|همگانی کردن (دموکراتیک کردن)
+denmark|دانمارک
+deny|انکار کردن
+denying|انکار کردن
+detective|کارآگاه
+detective's|مالِ کارآگاه
+developable|قابل اجرا و توسعه
+developers|سازندگان، توسعه‌دهندگان
+dexterity|چابکی دست، مهارت دست
+dictating|دیکته کردن، تحمیل کردن
+dilemma|دوراهی سخت
+disagree|مخالف بودن
+discern|تشخیص دادن
+dollars|دلارها
+dopamine|دوپامین (هورمون حس پاداش)
+double-layer|دولایه
+drill|سوراخ کردن (اینجا احتمالاً draw = کشیدن)
+drinking|نوشیدن
+drones|پهپادها
+ds|بخشی از نام نرم‌افزار 3ds Max
+dumber|کودن‌تر
+dystopian|ویران‌شهری، کابوس‌وار (ضد آرمان‌شهر)
+editors|ویراستارها
+educated|تحصیل‌کرده
+egor's|مالِ اگور
+elon|ایلان (ایلان ماسک)
+emails|ایمیل‌ها
+emirates|امارات
+employees|کارمندها
+employers|کارفرماها
+employment|استخدام، کار
+empowers|توانمند می‌کند
+emulate|تقلید کردن، شبیه‌سازی کردن
+engaged|درگیر، فعال
+engine|موتور (game engine = موتور بازی‌سازی)
+engineer|مهندس (prompt engineer = پرامپت‌نویس)
+engines|موتورها
+enrich|غنی کردن
+enriching|غنی کردن
+epstein|اپستین (نام یک آدم مشهور در خبرها)
+equals|برابر است با
+equipped|مجهز
+essays|مقاله‌ها، جستارها
+estimate|تخمین زدن
+evidences|مدرک‌ها
+examine|بررسی کردن، آزمودن
+expecting|انتظار داشتن
+exposing|افشا کردن
+extrapolating|تعمیم دادن (به حوزه‌ی دیگر)
+facebook|فیسبوک
+facilitation|آسان‌سازی
+factories|کارخانه‌ها
+failed|رد شد، شکست خورد
+fairy|پری (fairy tales = قصه‌های پریان)
+fantasy|خیال، تخیل
+fears|ترس‌ها
+fell|افتاد
+fewer|کمتر (برای تعداد)
+file|فایل، پرونده
+filmed|فیلمبرداری شد
+finalizing|نهایی کردن
+firms|شرکت‌ها، دفترها
+first-semester|ترم اولی
+fixate|ثابت کردن
+flexibility|انعطاف
+formal|شکلی، فرمی (formal possibilities = امکان‌های شکلی)
+forum|انجمن (سایت گفتگو)
+framed|در قاب گذاشته، این‌طور معرفی شده
+fucking|لعنتی (کلمه‌ی بی‌ادبانه)
+full-time|تمام‌وقت
+fuzzy|مبهم، تار
+generations|نسل‌ها
+genetic|ژنتیکی
+genetical|ژنتیکی (شکل نادرست genetic)
+genocide|نسل‌کشی
+germanized|آلمانی‌شده
+gimmick|ترفند، چیز نمایشی بی‌ارزش
+github|گیت‌هاب (سایت اشتراک کد)
+gotten|گرفته، به دست آورده
+government|دولت
+governments|دولت‌ها
+gpt|GPT (مدل زبانی شرکت OpenAI)
+grandmother|مادربزرگ
+grasshopper|گرس‌هاپر (برنامه‌نویسی تصویری در راینو)
+grave|قبر
+grimm|گریم (برادران گریم، گردآورندگان قصه)
+grimm's|مالِ گریم
+group's|مالِ گروه
+guesses|حدس‌ها
+guilty|گناهکار
+gutenberg|گوتنبرگ (مخترع چاپ با حروف متحرک)
+gutenberg's|مالِ گوتنبرگ
+haltung|موضع، نگرش (کلمه‌ی آلمانی)
+handmade|دست‌ساز
+harder|سخت‌تر
+hardest|سخت‌ترین
+hesitations|تردیدها
+hired|استخدام شد
+hitters|زننده‌ها (button hitters = دکمه‌زن‌ها)
+hobby|سرگرمی
+homo|هومو (Homo sapiens = انسان خردمند)
+hopeful|امیدوار
+hormone|هورمون
+ideation|ایده‌پردازی
+imperfect|ناقص، ناکامل
+imperfectly|به‌طور ناکامل
+impressions|برداشت‌ها، اثرها
+improving|بهتر کردن
+impulse|تلنگر، انگیزه
+indistinguishable|غیرقابل تشخیص
+inevitable|اجتناب‌ناپذیر، حتمی
+inhabit|ساکن شدن، زندگی کردن در
+innovative|نوآورانه
+instantly|فوراً
+intellectually|از نظر فکری، با عقل
+intersection|نقطه‌ی تلاقی، اشتراک
+invention|اختراع
+isabella|ایزابلا (نام یک دانشجو)
+island|جزیره
+japanese|ژاپنی
+jeff|جف (جف بزوس)
+jobs|شغل‌ها
+judgement|قضاوت
+jury|ژوری (داوری پایان ترم)
+killed|کشت
+killer|قاتل
+killing|کشتن
+label|برچسب
+labelled|برچسب‌دار
+law|قانون
+laws|قانون‌ها
+lawyer|وکیل
+lazy|تنبل
+leaders|رهبران، مدیران
+leadership|رهبری، مدیریت
+letters|حروف، نامه‌ها
+lied|دروغ گفت
+losing|از دست دادن
+lyrical|شاعرانه
+magazines|مجله‌ها
+majestic|باشکوه
+makers|سازندگان (model makers = ماکت‌سازها)
+manual|دستی
+martin's|مالِ مارتین
+math|ریاضی
+mathematical|ریاضی
+mathematicians|ریاضی‌دان‌ها
+mathematics|ریاضیات
+mattresses|تشک‌ها
+mature|پخته شدن، پخته
+mechanical|مکانیکی
+meetings|جلسه‌ها
+memorising|حفظ کردن
+misaligned|ناهماهنگ، از مسیر خارج
+misused|سوءاستفاده کرد
+misusing|سوءاستفاده کردن
+moltbook|مولت‌بوک (انجمن آنلاین فقط برای عامل‌های هوش مصنوعی)
+month|ماه
+mujda|مژده (نام یک دانشجو)
+multiply|ضرب کردن
+multiplying|ضرب کردن
+mushroom|قارچ
+musk|ماسک (ایلان ماسک)
+mystery|راز، معما
+naturally|به‌طور طبیعی
+navigating|راه پیدا کردن در، هدایت کردن
+neanderthal|نئاندرتال (گونه‌ای انسان باستانی)
+neanderthals|نئاندرتال‌ها
+nersc|نام یک مؤسسه (شنیده‌شده، حدسی)
+non-stop|بی‌وقفه
+numbers|عددها
+obstruction|مانع (اینجا یعنی abstraction = انتزاع)
+olympiad|المپیاد
+operate|کار کردن، عمل کردن
+orders|دستور می‌دهد، سفارش‌ها
+originality|اصالت، تازگی
+owner|مالک، صاحب
+pace|سرعت، آهنگ
+pacified|آرام شده، رام شده
+paid|پرداخت شده، پول گرفتن
+pains|دردها (اینجا احتمالاً نشانه‌های چهره)
+painted|نقاشی کرد
+painters|نقاش‌ها
+painting|نقاشی
+parametric|پارامتریک
+part-time|پاره‌وقت
+paste|چسباندن (copy and paste)
+paying|پرداختن
+pens|خودکارها، قلم‌ها
+pessimistic|بدبین
+pets|حیوان‌های خانگی
+pine|کاج (چوب کاج)
+pits|گودال‌ها
+plan-table|میز نقشه
+poet|شاعر
+policies|سیاست‌ها، قانون‌ها
+politicians|سیاستمداران
+portfolios|نمونه‌کارها
+post-humanistic|پساانسانی
+posts|پست‌ها (blog posts = نوشته‌های وبلاگ)
+predator|شکارچی
+predominant|غالب، مسلط
+prevented|جلوگیری شد
+prioritizing|اولویت دادن
+pro|حرفه‌ای (نسخه‌ی Pro)
+probabilities|احتمال‌ها
+professions|حرفه‌ها
+profit|سود بردن
+progresses|پیش می‌رود
+proofs|اثبات‌ها
+proving|ثابت کردن
+psychotherapy|روان‌درمانی
+puppets|عروسک‌های خیمه‌شب‌بازی
+puppy|توله‌سگ
+puts|می‌گذارد
+questioned|زیر سؤال برد
+rabbit|خرگوش (rabbit hole = چاه بی‌ته یک موضوع)
+rana's|مالِ رعنا (نام یک دانشجو)
+reaffirmed|دوباره تأیید کرد
+reaffirming|اطمینان‌بخش، دوباره تأییدکننده
+realised|فهمید
+reassigned|دوباره داده شده
+recall|به یاد آوردن
+recite|از بر خواندن
+recognise|شناختن، تشخیص دادن
+recreates|دوباره می‌سازد
+reduce|کم کردن
+reels|ریلز (ویدئوهای کوتاه اینستاگرام)
+refine|بهتر و دقیق‌تر کردن
+refocus|دوباره تمرکز کردن
+regardless|صرف‌نظر از
+release|منتشر کردن، بیرون دادن
+released|منتشر شد
+renaissance|رنسانس، نوزایی
+render|رندر (تصویر ساخته‌شده از مدل)
+rendered|رندر شده
+renderer|رندرکار
+renderers|رندرکارها
+replaceable|قابل جایگزینی
+replaced|جایگزین شد
+replacing|جایگزین کردن
+replicating|کپی کردن، تکرار کردن
+replication|کپی، تکرار
+replying|جواب دادن
+resist|مقاومت کردن
+resort|پناه بردن (resort to = متوسل شدن)
+restricts|محدود می‌کند
+returning|برگشتن
+revit|رِویت (نرم‌افزار BIM)
+rhino|راینو (نرم‌افزار مدل‌سازی سه‌بعدی)
+rise|بالا رفتن
+rotated|چرخیده
+rsf|RSF (یک گروه مسلح در سودان)
+sapien|ساپینس (Homo sapiens)
+sapiens|ساپینس (Homo sapiens = انسان خردمند)
+sats|SAT (آزمون ورودی دانشگاه آمریکا)
+saves|صرفه‌جویی می‌کند
+scare|ترساندن
+scared|ترسیده
+scheme|طرح، نقشه (larger scheme of things = تصویر بزرگ‌تر)
+schirm|پرده، صفحه (کلمه‌ی آلمانی Schirm)
+scientist|دانشمند
+seemed|به نظر رسید
+selects|انتخاب می‌کند
+selling|فروختن (selling point = نقطه‌ی قوت فروش)
+sells|می‌فروشد
+sensitive|حساس
+serves|خدمت می‌کند
+service|خدمت
+shifts|تغییرها
+shops|مغازه‌ها (sweatshops = کارگاه‌های استثماری)
+shrink|کوچک کردن
+sir|آقا
+sixth|ششم (sixth sense = حس ششم)
+sizes|اندازه‌ها
+smoother|صاف‌تر
+soap|صابون (احتمالاً بد شنیده شده)
+solves|حل می‌کند
+sophistication|پیچیدگی، ظرافت
+spare|اضافه، آزاد (spare time = وقت آزاد)
+spending|گذراندن، خرج کردن
+spine|عطف کتاب، ستون فقرات
+spy|جاسوسی کردن
+stance|موضع
+stood|ایستاد
+strategies|راهبردها
+stream|جریان
+strokes|ضربه‌ها، خط‌ها (large strokes = خط‌های کلی)
+strongest|قوی‌ترین
+submitting|تحویل دادن
+succeed|موفق شدن
+succeeded|موفق شد
+succeeds|موفق می‌شود
+sudan|سودان
+sufficiently|به‌اندازه‌ی کافی
+suggests|پیشنهاد می‌کند
+superhuman|فرابشری
+surely|حتماً
+survival|بقا، زنده ماندن
+sustaining|نگه داشتن، پایدار کردن (sustain life = زندگی را نگه داشتن)
+sweat|عرق (sweatshops = کارگاه‌های استثماری)
+tape|نوار چسب
+tempting|وسوسه‌انگیز
+terrifying|وحشتناک
+theirself|خودشان (شکل غیررسمی)
+themself|خودش (برای کسی که جنسیتش گفته نشده)
+three-year-old|بچه‌ی سه‌ساله
+thursday|پنجشنبه
+transferable|قابل انتقال
+transition|گذار، دوره‌ی تغییر
+trap|تله
+treadmill|تردمیل
+two-layer|دولایه
+undigitized|دیجیتال‌نشده
+unimaginable|غیرقابل تصور
+uniqueness|یکتایی
+unperfect|ناکامل (شکل نادرست imperfect)
+urgent|فوری
+vacation|تعطیلات
+valued|ارزشمند دانسته شده
+villages|روستاها
+wake-up|بیدارباش (wake-up story = داستان هشداردهنده)
+well-made|خوش‌ساخت
+well-run|خوب اجراشده
+whereabouts|محل، جا
+whoever|هر کس که
+wires|سیم‌ها
+wrapping|جمع‌بندی (wrapping up)
+year's|مالِ سال

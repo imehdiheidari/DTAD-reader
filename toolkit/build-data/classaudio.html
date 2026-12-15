@@ -34,7 +34,8 @@
     pane.classList.add('has-audio');
     let part=0; const list=[];
     pane.querySelectorAll('aside.slide, p').forEach(el=>{
-      if(el.tagName==='ASIDE'){const m=el.textContent.match(/\bPart (\d+)\b/); if(m) part=Math.min(+m[1]-1,parts.length-1); return;}
+      // read the box's own text: the "Slide" tag would run into "Part" ("SlidePart 2") and break the word boundary
+      if(el.tagName==='ASIDE'){const tx=[...el.children].filter(x=>!x.classList.contains('slide-tag')).map(x=>x.textContent).join(' '), m=tx.match(/\bPart (\d+)\b/); if(m) part=Math.min(+m[1]-1,parts.length-1); return;}
       const ts=el.querySelector('.ts'); if(!ts||el.closest('aside')) return;
       el.classList.add('cue'); const c={p:el,part,t:sec2(ts.textContent)}; list.push(c); el._cue=c;
     });
